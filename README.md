@@ -23,3 +23,6 @@ python -m unittest tests/test_v3.py
 cd ../analysis && python build_paper_figures.py
 ```
 Re-grading the saved runs needs no model server. `longdoc/README.md` documents an earlier multi-task version of the harness and is kept for reference.
+
+## Frozen code hashes
+`logs/v3_FROZEN_code_hashes.txt` lists the SHA-256 hashes of the collection code frozen before the runs. All collection files match. `grade_v3.py` differs because of the analysis-only design-check repair disclosed in Appendix B of the paper; it does not affect collection.
