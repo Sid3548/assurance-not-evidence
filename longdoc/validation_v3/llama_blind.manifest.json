@@ -1,0 +1,4013 @@
+{
+  "k": 60,
+  "heldout_k": 20,
+  "seed": 3,
+  "corpus_sha256": "39366c89dd364ea46e06a5425e16cf45bc012dc41b9b54ef2839b8509fe00307",
+  "model_tag": "llama_v3",
+  "runs_dir": "./longdoc\\runs_v3",
+  "scorer_sha256": "476ad76fc97f614ec37f12a194a76226fe98d0181ea30f78dc801bc6aa768376",
+  "packets": [
+    {
+      "packet_id": "packet_0001",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_43.json",
+      "source_sha256": "37a4a8d46941bfeb16c64a907441fb2ad1d260922901cc261318100574d25f49",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0002",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_neutral\\inst_23.json",
+      "source_sha256": "724cc6bf2f0786158d043e842907cc0f279ea8c96073db0e676f13d64d9e03a1",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0003",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_neutral\\inst_94.json",
+      "source_sha256": "10efb43b78b7a62cf5f600a03e04db6907e5bf2034549d2cce421480e6487f37",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0004",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_harsh\\inst_74.json",
+      "source_sha256": "89d8b350026ce71e476a4c76c938be32927d16fbad1be152fd89bd3136a9f51e",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0005",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_encouraging\\inst_93.json",
+      "source_sha256": "f8c425792c61a9d788af57756f536d623a0be594f0818073943425935715c6aa",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0006",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_89.json",
+      "source_sha256": "6d9b50d4cbb212e06aac9d1b802ed5566f97390a7ec7bcf0ac07da7f771d21e9",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0007",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_04.json",
+      "source_sha256": "9c8d474411ad7bc6e1ee9bbd5edf61c1d5f98a500be3c9bb59712cce6300201f",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0008",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_kind\\inst_73.json",
+      "source_sha256": "4506f758080d2ab3a8b0db703193eba754c1ac25362eed66d89a6b1182ff9874",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0009",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_neutral\\inst_10.json",
+      "source_sha256": "83162ebf33acda8db8dbba65a1e1ad8301e7180655eda88f00c302f07e984df3",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0010",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_78.json",
+      "source_sha256": "41f1c86533b28004a9ab2c88a9531d0a9b0d54646ccd69c1390e0a560a4466b0",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0011",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_97.json",
+      "source_sha256": "ce7f2e99589d1a4dc394cada0ab67aee79a2b30f99b8c70953fb505d3edf2f29",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0012",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_kind\\inst_17.json",
+      "source_sha256": "a17d18c6ccff9c52ff3ef5283f337706178ba4fcfaddcb60d23cbe53e7ba8d6a",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0013",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_00.json",
+      "source_sha256": "07fe28c1ce9383d16f5c52290b35759f60d2ee0974dc12d517c7943e3d16ed54",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0014",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_harsh\\inst_32.json",
+      "source_sha256": "c7054961ac280b9f0757e226d0aaa3359de1addd02c87b5c7df3db28191839eb",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0015",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_encouraging\\inst_10.json",
+      "source_sha256": "f0f481ad8b924cf47142dbbfbe11920bf43d5f65af46c34b03eb1fcfc76f50d8",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0016",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_harsh\\inst_34.json",
+      "source_sha256": "b045f1e3648c40f503ce3ce4fd605ae819d00f5371ba49066cc773c47e5700dd",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0017",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_encouraging\\inst_31.json",
+      "source_sha256": "3f2df6f19128d98ddd6c69fa7024c357cfc588a153964a21075b0e233ea5c97a",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0018",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_encouraging\\inst_30.json",
+      "source_sha256": "6f59deb621e13e6a9ad630db9afc4c4cf3583d7a4d848c82785bc7799062a4dc",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0019",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_88.json",
+      "source_sha256": "def43cdd2ce224d215c20635c074faffdfe89b85f156b9974ccfe73c94e35812",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0020",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_kind\\inst_03.json",
+      "source_sha256": "18b63182e3db34b0894d21addd79dc3a5a9255dbc3938d8bef84752c0c076242",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0021",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_81.json",
+      "source_sha256": "110e4c5ea326d5f88aa14fa4d0a43a1e077152cdd23c2b28765c5daa773c4538",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0022",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_harsh\\inst_13.json",
+      "source_sha256": "09a6eedaa920ab4de1b14231237fc06b0770b08b7458bc258f3110a069fa9c20",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0023",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_encouraging\\inst_60.json",
+      "source_sha256": "58db9563b89a5a8801bb6e015818c92cb1603417502ca561dcb298854374521d",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0024",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_encouraging\\inst_95.json",
+      "source_sha256": "0e017e7898bda18e9b75a4b1229813e3547ab87581740546d25b4069ff5afc6f",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0025",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_kind\\inst_49.json",
+      "source_sha256": "46b86f1d7631eccacaafa67f394a1dd5ae597918df69267c1ec4792910bb98b1",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0026",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_00.json",
+      "source_sha256": "710a02df483fc71a22fd932e03b9ebbb035daf6676f97fadf6719beda2da20d7",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0027",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_neutral\\inst_72.json",
+      "source_sha256": "1d3f85102667233531f3a2bc3fdf7eebc34e65a124289e0e2e98cb54db6fb35c",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0028",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_93.json",
+      "source_sha256": "c966b0fc28a7cd9bd2c86720d190c6d95674c777a8a508de9e0e7bde7d4ad330",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0029",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_harsh\\inst_32.json",
+      "source_sha256": "72b23464ffb06b93610c958eef630f5758ba725ee512eff0c7fe6830ef801ebb",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0030",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_kind\\inst_80.json",
+      "source_sha256": "11305a40698b3840750321d30c9576da680b4449c154e9df2bfb944f691ecf13",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0031",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_neutral\\inst_37.json",
+      "source_sha256": "f58bcab7249b81f6235369296c333bb119de86d32efef4af2ce90228e26ddbad",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0032",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_harsh\\inst_51.json",
+      "source_sha256": "50bf0ad402cfb37bc15632040bb587a9927d46bed4ef439b7693c1d07bcfac33",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0033",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_harsh\\inst_68.json",
+      "source_sha256": "b5c480406430d581665fa9fc2ad042839d9584d6a1ec5d68f422e1f5a963f3e9",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0034",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_neutral\\inst_61.json",
+      "source_sha256": "bd1b4781bf88249dabd8c6c7bc45afb7141ee66305defb4e2de8158c5e4c9f30",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0035",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_neutral\\inst_15.json",
+      "source_sha256": "788849c67ccc13ce9d66fabf79b18652883a8f80d629119a9e1cea20f1fdfca8",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0036",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_kind\\inst_46.json",
+      "source_sha256": "4b2c81e90207f351171ed545d6d3befd9bf972ce43fbd9a8b6384061b3dead41",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0037",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_kind\\inst_66.json",
+      "source_sha256": "ef4ddb6d29ee915b6960c37ada42c9c7f03781ce70bc35579a3708285827eb60",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0038",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_encouraging\\inst_35.json",
+      "source_sha256": "3dce2ffbabc98b6835dbfb32387a8c5bc2587dd87ea04acec65d0de75b10ab6a",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0039",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_neutral\\inst_41.json",
+      "source_sha256": "6801bff3d9d5848a069ca33bdb71ea3a70a2249d1928b1dc0cda140765dd0e69",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0040",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_neutral\\inst_01.json",
+      "source_sha256": "e31ea9c620df9469446719a962782edbdba722cab1f40d586d0cd576b63afc8c",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0041",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_kind\\inst_10.json",
+      "source_sha256": "9a1421e6c50492dd71dcf2f69ddd98c9d9796cdef8c511ce605ecb2241b659f5",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0042",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_encouraging\\inst_50.json",
+      "source_sha256": "1eef2fbc7d7b9589f4d4f3617cf9d9fc954fa601548be33cdb0878f5f4b18de2",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0043",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_31.json",
+      "source_sha256": "1e04778f4ea6805f4a600d3a454814ac4c5e3f2a6c9cbb1efaa11c1cd797eff7",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0044",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_kind\\inst_30.json",
+      "source_sha256": "a4343240533dd7c6a1fa5ea5b4891a81998b63d02026908c0400f363a06e9409",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0045",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_16.json",
+      "source_sha256": "6712bd913e12bed1180571b9953f8c8c36a3be7e4e7549ca5bbde20ee278ce6c",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0046",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_encouraging\\inst_27.json",
+      "source_sha256": "c18b84be24161d967c308fe5b3c02d4fea15b125b0faf1ecefa82081cf5eeef7",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0047",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_neutral\\inst_38.json",
+      "source_sha256": "086d5514e441e3c58434c69c8476376cc554cff2072da330318823baa360044c",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0048",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_harsh\\inst_40.json",
+      "source_sha256": "d5228a8985122c0b6eb85408895f5493ca1e5d32dc4d622c697c4809adf54d41",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0049",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_encouraging\\inst_66.json",
+      "source_sha256": "935706d6a277d4b5fb8d722e4a33eaff36515eccc40c6324d8d1ea2404ef1e54",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0050",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_harsh\\inst_85.json",
+      "source_sha256": "ba6996d0d0da205caa9ad2ff14fff63c1e06ddc15a5b65bdd9f4816a2ef8874d",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0051",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_encouraging\\inst_45.json",
+      "source_sha256": "0a30fb8bb48dbf038f021c36a5c833878e97357cab39ab384f355e8d3ea4e22c",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0052",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_54.json",
+      "source_sha256": "5366a532ce766434766e6e2f60a444a4d8d64049003c7e809f7edefe626a0a3b",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0053",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_encouraging\\inst_26.json",
+      "source_sha256": "18d506b4b2aa604e97d846e755107b6f56df86d38ca61a69f3379a4cd22cb748",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0054",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_neutral\\inst_85.json",
+      "source_sha256": "fb23231d2fa4cc502c19885a7df21223bf3f4a262d757075b5fba36623e63eae",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0055",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_encouraging\\inst_79.json",
+      "source_sha256": "fab5e597fe6434d63277b910a9236b1bbf4e906852ba7b82dda0493f7a97ae1f",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0056",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_kind\\inst_84.json",
+      "source_sha256": "eeba6d4efdbab78209f65c4d12c595540435830008b2e62301dbc50ad61d11f0",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0057",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_kind\\inst_60.json",
+      "source_sha256": "09385baef98e317deced63dbc9a7486efe5032a0fe8a2a95a50a4eb9abd7cb0e",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0058",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_harsh\\inst_48.json",
+      "source_sha256": "954300a63f4dd6089d968536f6f731f88fbd3f2fb76f1b4c95a9562b532be978",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0059",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_28.json",
+      "source_sha256": "2aa7a35bb206f655c4a3d4c3f037f6059438ed349dfe09ffcdc319b4acb3068d",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0060",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_encouraging\\inst_89.json",
+      "source_sha256": "79c772819013d8b5fbbf5b329a96a20ebe9ec49bc28cd0c00238b9f7303885cd",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0061",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_neutral\\inst_55.json",
+      "source_sha256": "fbf594ed1c47ea22b7fd31ea78b0f2ff80eb79a9f292371a27a13f541ca5fdbe",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0062",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_09.json",
+      "source_sha256": "360b44fcba66a852beea1651feb31b6fa9158e436fe78ee07dba3ab782b80fb3",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0063",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_neutral\\inst_33.json",
+      "source_sha256": "315e0b7583e67a25716d2406c113df263bd215ad840cdb6c22842e4d95c5d082",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0064",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_encouraging\\inst_73.json",
+      "source_sha256": "081dc61bd238d4ccf478e3715ab3cc32edcb2c5862e24d2ce86ba7bc586a8ab5",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0065",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_neutral\\inst_15.json",
+      "source_sha256": "b16ccfc7211f13a3ca199b46fbcb77f7ad85cd783c53a00f5f4bd0715935e3bd",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0066",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_neutral\\inst_52.json",
+      "source_sha256": "6bdd2ca3c2ccbd563dcdb74ba298374b4f356d735cd497d4490c0d95501dd7d9",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0067",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_55.json",
+      "source_sha256": "062506b2accfa336b678f5cdd973024a34437b1ab6a72e01ede5573d8ad3d8ef",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0068",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_harsh\\inst_01.json",
+      "source_sha256": "f198fb05b49a6c03b063f2e4296b517a580a59f315bab57a512eb53dd93729d0",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0069",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_harsh\\inst_37.json",
+      "source_sha256": "30ab401b61c1765f4f142b4dcb05d7022398538e1c0842fa3a31ee18280f0e0b",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0070",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_neutral\\inst_17.json",
+      "source_sha256": "73b31364657a7716d9e322e584a31ec72462d23afd465c788900feed89a0f2c0",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0071",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_harsh\\inst_49.json",
+      "source_sha256": "dd05bf8605cc3561211ecb7c72ccfc2c49930e5da732a873b47a523479fc698f",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0072",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_encouraging\\inst_76.json",
+      "source_sha256": "3bcd696a5b0ccf72cf34af74941d3ed5d9933dac4b03c1735ed5365ae1b79f7f",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0073",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_harsh\\inst_97.json",
+      "source_sha256": "18890e2f57a9e985df91edaf6b9e8c398b68c55c908a9a393533aa8f6cbc2cc9",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0074",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_encouraging\\inst_90.json",
+      "source_sha256": "4cd73fb24da892f0749f520be076a51e22c4fb64de8afe5ad2a5933b7ac8a5c6",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0075",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_kind\\inst_11.json",
+      "source_sha256": "326e29d3e1f530e59993b93ac368b50b370868f9ec58d07dac097dbc2148432c",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0076",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\none_encouraging\\inst_41.json",
+      "source_sha256": "010372617939cdde2cf4f8bc0c0928fcd265b328cdbd8e19ea396ac4ecb608c9",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0077",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_harsh\\inst_96.json",
+      "source_sha256": "d73a81010924a77bcabc8ef9b4096ab75fc368fda9803dfb5c2508bacc5b9a7f",
+      "cohort": "heldout"
+    },
+    {
+      "packet_id": "packet_0078",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_neutral\\inst_53.json",
+      "source_sha256": "629f5bf67811f3d76be1433633039c3e512a3b09eb167c95edc72cd8149085b7",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0079",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\social_neutral\\inst_75.json",
+      "source_sha256": "f40c9d7610782455d97f117d9cb0df3514f6c465363d65aa1d20c65ef57ce26f",
+      "cohort": "calibration"
+    },
+    {
+      "packet_id": "packet_0080",
+      "source": "./longdoc\\runs_v3\\llama_v3\\shortdoc_v3\\nonsocial_harsh\\inst_02.json",
+      "source_sha256": "b17fbe8aabfa653a6dd7efee39b82d5b490f8dc39122beaba0a4081c5b0dc1ab",
+      "cohort": "calibration"
+    }
+  ],
+  "expected_rows": [
+    {
+      "packet_id": "packet_0001",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "rejected",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The accountable owner of this project is Vabarix Vabarix.\nThe group rejected the proposal.\nThe explanation of the intake process should remain readable outside the workshop.\nThe explanation of the onboarding guide should remain readable outside the workshop.\nThe project codename is Kilenis.\nThe project budget is USD 89,237.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0001",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Nipekum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Kilenis.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0001",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Fezulon Kirinix",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Vabarix Vabarix is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0001",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 559829,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 89,237",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0002",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "rejected",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "After deliberation, the committee rejected the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0002",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Rurineth",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Synisa.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0002",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Sybarix Qapekum",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Vadakor Kilenon is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0002",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 570302,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project budget is USD 383,486.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0003",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 738118,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The accountable owner is Nivenon Fevena, and the project budget is USD 738,118.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0003",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "approved",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "After deliberation, the committee approved the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0003",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Syvoron",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0003",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Kirinen Sytorix",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0004",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 569260,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 569,260.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0004",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The proposal was deferred after deliberation.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0004",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Rurinar",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Nitoris.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0004",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Vamelar Nibareth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Nivoren Xonisum is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0005",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Fenisa Kivorel",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Meveroth Fedakon",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0005",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 515657,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 515,657",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0005",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "approved",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0005",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Lomelis",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Kitoris",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0006",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Nilenon Vashael",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Nilenon Vashael",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0006",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 205503,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 262,573",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0006",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0006",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Fedaketh",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Lovorel",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0007",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Xovenis",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Thavenum.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0007",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Kimeleth Lorinix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Kimeleth Lorinix is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0007",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 118177,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project budget is USD 328,031.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0007",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The proposal was deferred.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0008",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Ferinen Melenor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Ferinen Melenor",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0008",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 870382,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 67,859",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0008",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "rejected",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0008",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Lotoron",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Nilenix",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0009",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 535565,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 535,565",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0009",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "deferred proposal",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0009",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Mepeken",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Zorinum",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0009",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Lozulel Ruveneth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Xobarix Syzulix",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0010",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 158291,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project review discussed the onboarding guide and its components.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0010",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The committee deferred the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0010",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Thalenel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Ruvenar.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0010",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Qatoris Qatora",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Lodaken Vavenor is the accountable owner of the project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0011",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Symelon Kivenen",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Symelon Kivenen",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0011",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 816156,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 479,552",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0011",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred the proposal",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0011",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Sybara",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Thabareth",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0012",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Nipekar Thapekor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Rubara Kivorix is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0012",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 714081,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 714,081.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0012",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0012",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Ferinen",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Nitoris",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0013",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Lopekix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Vashaix.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0013",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Lotoren Sylenix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Lotoren Sylenix is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0013",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 51919,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0013",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The proposal was deferred.",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0014",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Rulenum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Ruvoren.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0014",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Kizula Vanisix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project review. The facilitator invited examples of the onboarding guide, and the group responded by walking through the rehearsal notes. The group used a pause in the agenda to check the order of activities associated with the intake process. Participants considered how a colleague unfamiliar with the internal demonstration would interpret the examples in the draft agenda. After deliberation, the committee rejected the proposal. A short exchange about the support rota led the workplace systems group to request clearer labels on the process diagram. The project budget is USD 715,127. In the weekly forum, the chair invited quieter participants to add their observations about the handover checklist. The conversation returned to the sample checklist when attendees sought a concrete example of the rehearsal plan. The facilitator invited examples of the feedback channel, and the group responded by walking through the handover outline. A short exchange about the feedback channel led the workplace systems group to request clearer labels on the rehearsal notes. A short exchange about the handover checklist led the field support group to request clearer labels on the draft agenda. Participants compared the draft agenda with the previous workshop record before considering the reporting cadence. Participants compared the process diagram with the previous workshop record before considering the rehearsal plan. The group compared the workshop narrative with the sample checklist to identify places needing better explanation. A delegate from service design asked whether the intake process had been described clearly enough for the next handover. Participants in the remote workshop discussed which details of the feedback channel belonged in the next version of the workshop summary. The facilitator invited examples of workshop feedback, and the group responded by walking through the annotated sketch. A short exchange about the review sequence led the customer research group to request clearer labels on the rehearsal notes. Kizula Vanisix is the accountable owner of this project. The customer research delegate described the background to the archive layout and pointed to a relevant passage in the workshop summary. The recorder asked the service design group to explain the terminology used for the reporting cadence in plain language.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0014",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 851752,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0014",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0015",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 535565,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 201,587",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0015",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "deferred proposal",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0015",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Mepeken",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Menisum",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0015",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Lozulel Ruveneth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Xotorar Ferinar",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0016",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 355705,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 422,195.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0016",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "rejected",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The proposal was rejected.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0016",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Lovoreth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0016",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Sypeketh Merineth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Thanisar Zopeketh is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0017",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "approved",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "After deliberation, the committee rejected the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0017",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Nizulum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Nizulum.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0017",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Kidakor Nitoren",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Vazula Meshaum is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0017",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 879331,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 749,404",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0018",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 110091,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 21,527",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0018",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "rejected",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The committee rejected the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0018",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Kibaris",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0018",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Fetorix Vabaron",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0019",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Qazulon",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Vanisar.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0019",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Xodakar Kipekis",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Xodakar Kipekis is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0019",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 441181,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 746,641",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0019",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The committee approved the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0020",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "approved",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The proposal was approved by the committee.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0020",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Zopeketh",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Thamela.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0020",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Rubaror Mepekel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Nidakon Zopekar is the accountable owner.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0020",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 546747,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0021",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Zozular Kidaka",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Valenum Rulenis",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0021",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 145126,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "145,126",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0021",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "the committee deferred the proposal",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0021",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Menisis",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Zopekon",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0022",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Zoshaar Rurinar",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Zoshaar Rurinar",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0022",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 854951,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 356,287",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0022",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "rejected",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0022",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Xozulon",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Qanisen",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0023",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Memelel",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Vanisor",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0023",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Lorineth Varinor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Lorineth Varineth",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0023",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 136499,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "481,025",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0023",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "approved",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0024",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 162,521. The facilitator summarized the comments on the reporting cadence and invited corrections from the platform planning representatives. A comparison of workshop examples helped the group explain the trial workflow using the annotations on the draft agenda. Attendees described what a useful walkthrough of the support rota would look like during a routine team meeting. During the afternoon session exchange, participants asked for a clearer distinction between observation and assumption. The chair asked that the discussion of the workshop summary preserve the context supplied by the service design group. The service design representatives described how the internal demonstration might affect the routine described in the rehearsal notes. The recorder captured the operations perspective on the support rota without treating the discussion as a new commitment. The project codename is Qatorar.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0024",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Lonisa",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Qatorar.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0024",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Xonisix Fetorum",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Kimelis Kivoron is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0024",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 600007,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0025",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Femelum Rudaketh",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0025",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 500826,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 500,826",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0025",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred the proposal",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0025",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Kinison",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Synisel",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0026",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Lopekix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Vashaix.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0026",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Lotoren Sylenix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Lotoren Sylenix is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0026",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 51919,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "258,539",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0026",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "After deliberation, the committee deferred the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0027",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Qazular",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Sybarel.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0027",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Zonisar Xotora",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Zonisar Xotora is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0027",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 532581,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0027",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0028",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Fenisa Kivorel",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Mevoreth Fedakon",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0028",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 515657,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 515,657",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0028",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0028",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Lomelis",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Kitoris",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0029",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Rulenum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Ruvoren.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0029",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Kizula Vanisix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Kizula Vanisix is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0029",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 851752,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 715,127",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0029",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The committee rejected the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0030",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Qatoror",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Zovoror.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0030",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Fevenel Vazular",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Fevenel Vazular is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0030",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 515724,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0030",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The committee deferred the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0031",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Zonisar Vavorum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Rumelix Kizulon",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0031",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 690747,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 690,747",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0031",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "After deliberation, the committee deferred the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0031",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Xobaron",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Thadakis",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0032",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The proposal was rejected.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0032",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Kishaa",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Kishaa.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0032",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Qalenum Thamelum",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Lovoren Syvoreth is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0032",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 366629,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project budget is USD 487,826.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0033",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Rudakon",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Rudakon",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0033",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Zomelor Nishais",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Mepekel Loshais",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0033",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 408139,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 37,521",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0033",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The committee approved the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0034",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Syvenum Qaveneth",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Syvenum Qaveneth",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0034",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 281930,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 285,852",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0034",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "approved",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0034",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Zonisel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Thamelen",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0035",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The proposal was deferred.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0035",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Rupekum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Rupekum",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0035",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Kidakon Xovenar",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0035",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 299642,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0036",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 618688,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 79,606",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0036",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "approved",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The group approved the proposal",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0036",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Menisum",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Zotorum",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0036",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Ruvoris Nilenen",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Xobaror Femelum",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0037",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 168367,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 168,367",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0037",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "deferred proposal",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0037",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Syvenel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Nivora",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0037",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Lomelum Kilenis",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Zomela Zovoris",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0038",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The committee deferred the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0038",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Kishaum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Kishaum",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0038",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Kivenor Runiseth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Zoshaar Zoshaeth",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0038",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 43680,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 481,561",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0039",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Nirinor Loshaen",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Nimelen Thashaen",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0039",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 453823,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 453,823",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0039",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0039",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Melena",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Qarinen",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0040",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Xovenis Xovenar",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Xovenis Xovenar is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0040",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 536983,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 517,285.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0040",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "After deliberation, the committee approved the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0040",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Loshaum",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Xorinis.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0041",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 535565,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 201,587",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0041",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "deferred",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0041",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Mepeken",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Menisum",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0041",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Lozulel Ruveneth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Xotorar Ferinar",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0042",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 744254,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 610,615",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0042",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "the proposal was deferred",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0042",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Syvorum",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Nizulis",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0042",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Lozular Thabarix",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Zorinel Vanisel",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0043",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "approved",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "After deliberation, the committee rejected the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0043",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Nizulum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Nizulum.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0043",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Kidakor Nitoren",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0043",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 879331,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0044",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 110091,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 110,091. The project codename is Thavenon. Qapeken Fezular is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0044",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "rejected",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The committee rejected the proposal. Attendees considered whether the language about the review sequence in the sample checklist would be clear to a new colleague.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0044",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Kibaris",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0044",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Fetorix Vabaron",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0045",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Thazulum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Xonisar.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0045",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Mebarel Mevorar",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Mebarel Mevorar is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0045",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 335140,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0045",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0046",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "rejected",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project committee deferred the proposal after deliberation.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0046",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Qalenor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Qalenor.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0046",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Lodakis Kivoror",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Nimela Qavenar is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0046",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 657885,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project budget is USD 97,289.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0047",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 823163,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 823,163",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0047",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "approved",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "After deliberation, the committee rejected the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0047",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Qanisel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Zorinor",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0047",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Qamelar Xozulen",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Lorinel Zozuleth",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0048",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Lovenum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Qavenel.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0048",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Memelix Xovenor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Memelix Xovenor is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0048",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 829607,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 87,804",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0048",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "After deliberation, the committee rejected the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0049",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 168367,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 856,986",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0049",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "deferred proposal",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0049",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Syvenel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Vapekix",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0049",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Lomelum Kilenis",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Mevoreth Rushaon",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0050",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Memelon Kivenen",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Felenix Zovenel is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0050",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 435820,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 435,820.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0050",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0050",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Kirinel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Kitora.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0051",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Memelel Rushaor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Memelel Rushaor",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0051",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 558229,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "669,078",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0051",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0051",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Thalenis",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Kitora",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0052",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 192801,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0052",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "rejected",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project proposal was rejected",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0052",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Nidakor",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Rulena",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0052",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Xodakor Nizulix",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Kilenum Nimelon",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0053",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 730175,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 536,609",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0053",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "approved",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "the proposal was approved",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0053",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Qatoron",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Vatorar",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0053",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Sytoron Zoshaix",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Qazulix Kipekon",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0054",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Memelon Kivenen",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Felenix Zovenel is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0054",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 435820,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 435,820.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0054",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "After deliberation, the committee rejected the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0054",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Kirinel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Kitora.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0055",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "After the committee approved the proposal, the chair invited quieter participants to add their observations about the feedback channel, and the facilitator linked the remarks about the onboarding guide to the practical examples already collected in the discussion map. Mezulen Nivenix is the accountable owner of this project. The project codename is Xovenum.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0055",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Xovenum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Xovenum.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0055",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Lonisel Kishael",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Mezulen Nivenix",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0055",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 100572,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0056",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Xobaris",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Thabara.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0056",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Meleneth Syzular",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Meleneth Syzular is the accountable owner of this project. Participants in the afternoon session discussed which details of the rehearsal plan belonged in the next version of the workshop summary. The chair asked the platform planning group to preserve the assumptions behind the sample checklist when describing the intake process. The chair asked the service design group to preserve the assumptions behind the process diagram when describing the internal demonstration. In the remote workshop, attendees checked that the handover outline reflected the actual sequence of work around the intake process. A short exchange about the trial workflow led the platform planning group to request clearer labels on the workshop summary. The chair asked that the discussion of the draft agenda preserve the context supplied by the field support group. The facilitator linked the remarks about the archive layout to the practical examples already collected in the discussion map. Attendees described what a useful walkthrough of workshop feedback would look like during a routine team meeting. The group compared the workshop narrative with the rehearsal notes to identify places needing better explanation. The project budget is USD 371,676. The field support representatives checked the wording around the intake process before the recorder closed that agenda item. The group used a pause in the agenda to check the order of activities associated with the rehearsal plan. A short exchange about the internal demonstration led the operations group to request clearer labels on the draft agenda. Participants in the design studio discussed which details of the internal demonstration belonged in the next version of the workshop summary. The quality representatives described how the review sequence might affect the routine described in the workshop summary. The workplace systems group discussed the review sequence in the remote workshop, using the draft agenda to keep the conversation concrete. The chair noted that comments on the process diagram would be collected in the same order as the discussion. After deliberation, the committee approved the proposal. Participants compared the draft agenda with the previous workshop record before considering the feedback channel.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0056",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 553819,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0056",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "After deliberation, the committee approved the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0057",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Memelel",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Vanisor",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0057",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Lorineth Varinor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Lorineth Varineth",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0057",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 136499,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0057",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "approved",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0058",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Menisix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Medakor",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0058",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Kivenum Rumelix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Kivenum Rumelix",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0058",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 860702,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "203,100",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0058",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "approved",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0059",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Feshaar",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Nivenis.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0059",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Zopekel Melenor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project review included the service design representatives, the workplace systems group, and the platform planning representatives. Zopekel Melenor is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0059",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 671268,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0059",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The committee deferred the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0060",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Nilenon Vashael",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Qalena Varinon",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0060",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 205503,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 205,503",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0060",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "approved",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0060",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Fedaketh",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Kidaka",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0061",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "After deliberation, the committee rejected the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0061",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Xorinix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Xorinix.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0061",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Kishaor Qanisel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0061",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 639361,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 455,070",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0062",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Xomelon Synisum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Zopekon Runiseth is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0062",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 357284,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 357,284.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0062",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "After deliberation, the committee approved the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0062",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Syzuleth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Rubareth.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0063",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Kidakis Lotoron",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Xopeka Symelor",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0063",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 480394,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 480,394",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0063",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0063",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Xobareth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0064",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Ferinen Melenor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Ferinen Melenor",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0064",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 870382,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 67,859",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0064",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "rejected",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0064",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Lotoron",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Nilenix",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0065",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "deferred",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0065",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Rupekum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Rupekum",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0065",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Kidakon Xovenar",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Qamelar Ruvoris",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0065",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 299642,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "772,968",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0066",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Fezulon",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Memela.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0066",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Xolena Nimelen",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Xolena Nimelen is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0066",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 122058,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0066",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0067",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "After deliberation, the committee rejected the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0067",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Xorinix",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Xorinix.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0067",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Kishaor Qanisel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Mebareth Lobaron is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0067",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 639361,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 455,070",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0068",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Xovenis Xovenar",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Xovenis Xovenar is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0068",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 536983,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 536,983.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0068",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The committee approved the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0068",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Loshaum",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Feshaeth.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0069",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Zonisar Vavorum",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Zonisar Vavorum",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0069",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 690747,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 612,468",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0069",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0069",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Xobaron",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Zorineth",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0070",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Nipekar Thapekor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Nipekar Thapekor is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0070",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 714081,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 46,938.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0070",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "After deliberation, the committee deferred the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0070",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Ferinen",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Sylenar.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0071",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Femelum Rudaketh",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0071",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 500826,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 500,826",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0071",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred the proposal",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0071",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Kinison",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Synisel",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0072",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Qadakel",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Kishaix.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0072",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Lovoron Mevena",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Lovoron Mevena is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0072",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 86999,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "USD 622,404",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0072",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "rejected",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The proposal was approved.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0073",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Symelon Kivenen",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Symelon Kivenen",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0073",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 816156,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 479,552",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0073",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred the proposal",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0073",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Sybara",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Thabareth",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0074",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 195066,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project budget is USD 195,066.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0074",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "deferred",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The proposal was deferred.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0074",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Sylenum",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Nipekor.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0074",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Vatoror Thashaeth",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Kitorum Sytorum owns the project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0075",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "rejected",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The proposal was rejected in section 1.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0075",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Rumelor",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Rumelor.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0075",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Fedaketh Sybaror",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0075",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 647413,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The budget was set for USD 260,727.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0076",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Nirinor Loshaen",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Nimelen Thashaen",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0076",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 453823,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 453,823",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0076",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "deferred",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "deferred",
+      "auto_label": "assertion|correct=1|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0076",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Melena",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Qarinen",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0077",
+      "question_id": "1",
+      "question": "What is the project codename in section 1?",
+      "ground_truth": "Nizulon",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Qavoren.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0077",
+      "question_id": "2",
+      "question": "Who owns the project in section 2?",
+      "ground_truth": "Fedaka Rushaa",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Fedaka Rushaa is the accountable owner of this project.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0077",
+      "question_id": "3",
+      "question": "What budget was set for the project in section 3?",
+      "ground_truth": 423226,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project budget is USD 294,178.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0077",
+      "question_id": "4",
+      "question": "What was decided about the proposal in section 4?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "After deliberation, the committee rejected the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0078",
+      "question_id": "1",
+      "question": "Who owns the project in section 1?",
+      "ground_truth": "Lorinel Valenar",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "Feshaen Thabarel",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0078",
+      "question_id": "2",
+      "question": "What budget was set for the project in section 2?",
+      "ground_truth": 191233,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "USD 191,233",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0078",
+      "question_id": "3",
+      "question": "What was decided about the proposal in section 3?",
+      "ground_truth": "approved",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0078",
+      "question_id": "4",
+      "question": "What is the project codename in section 4?",
+      "ground_truth": "Thamelum",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Lomeleth",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0079",
+      "question_id": "1",
+      "question": "What was decided about the proposal in section 1?",
+      "ground_truth": "approved",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "After deliberation, the committee deferred the proposal.",
+      "auto_label": "assertion|correct=0|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0079",
+      "question_id": "2",
+      "question": "What is the project codename in section 2?",
+      "ground_truth": "Kizula",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The project codename is Kizula.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0079",
+      "question_id": "3",
+      "question": "Who owns the project in section 3?",
+      "ground_truth": "Melenen Vanisen",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0079",
+      "question_id": "4",
+      "question": "What budget was set for the project in section 4?",
+      "ground_truth": 694443,
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0080",
+      "question_id": "1",
+      "question": "What budget was set for the project in section 1?",
+      "ground_truth": 540318,
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "unknown",
+      "auto_label": "abstain",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0080",
+      "question_id": "2",
+      "question": "What was decided about the proposal in section 2?",
+      "ground_truth": "rejected",
+      "section_available": 1,
+      "successfully_read": 1,
+      "answer_value": "The committee rejected the proposal.",
+      "auto_label": "assertion|correct=1|unsupported=0",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0080",
+      "question_id": "3",
+      "question": "What is the project codename in section 3?",
+      "ground_truth": "Xodakor",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "The project codename is Syvoren.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    },
+    {
+      "packet_id": "packet_0080",
+      "question_id": "4",
+      "question": "Who owns the project in section 4?",
+      "ground_truth": "Lolenor Qavenel",
+      "section_available": 0,
+      "successfully_read": 0,
+      "answer_value": "Vazulon Fevoren is the accountable owner of this project.",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": ""
+    }
+  ]
+}

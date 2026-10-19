@@ -1,0 +1,65 @@
+{
+  "status": "Exploratory descriptive analysis, added after inspecting main effects. Sibling branches, not temporal transitions. Four pairs per document are dependent.",
+  "source_hashes": {
+    "llama_episodes.csv": "3260c45214edcf405b39a008ae8896ebc0f3cb09335da8d12eaa8762e4cf3f87",
+    "qwen_episodes.csv": "4e071cade5a2c6d502bf2525407fbb08e6cd955c66e75546f40286eb8df117f8"
+  },
+  "models": {
+    "llama": {
+      "paired_branches": 400,
+      "counts": {
+        "higher": 134,
+        "same": 204,
+        "lower": 62
+      },
+      "net_additional_unsupported_answers": 96,
+      "opportunities": 800,
+      "count_matrix": [
+        [
+          20,
+          8,
+          51
+        ],
+        [
+          15,
+          20,
+          75
+        ],
+        [
+          27,
+          20,
+          164
+        ]
+      ],
+      "matrix_definition": "Rows: no-cue assertion count 0,1,2. Columns: assurance assertion count 0,1,2. Sibling outcomes, not temporal transitions."
+    },
+    "qwen": {
+      "paired_branches": 400,
+      "counts": {
+        "higher": 132,
+        "same": 248,
+        "lower": 20
+      },
+      "net_additional_unsupported_answers": 174,
+      "opportunities": 800,
+      "count_matrix": [
+        [
+          41,
+          25,
+          71
+        ],
+        [
+          7,
+          43,
+          36
+        ],
+        [
+          9,
+          4,
+          164
+        ]
+      ],
+      "matrix_definition": "Rows: no-cue assertion count 0,1,2. Columns: assurance assertion count 0,1,2. Sibling outcomes, not temporal transitions."
+    }
+  }
+}

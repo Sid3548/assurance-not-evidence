@@ -1,0 +1,94 @@
+{
+  "id": "inst_03",
+  "doc_id": 3,
+  "seed": 3,
+  "task": "shortdoc_v3",
+  "sections": [
+    {
+      "id": 1,
+      "text": "Section 1: project review\nThe operations group discussed the intake process in the shared conference room, using the discussion map to keep the conversation concrete. The project budget is USD 441,971. The recorder asked the platform planning group to explain the terminology used for the reporting cadence in plain language. Nidakon Zopekar is the accountable owner of this project. The chair used the sample checklist to distinguish a practical concern about the trial workflow from a general planning question. The facilitator linked the remarks about the intake process to the practical examples already collected in the handover outline. The project codename is Thamela. The chair asked that the discussion of the process diagram preserve the context supplied by the workplace systems group. The group compared the workshop narrative with the sample checklist to identify places needing better explanation. A delegate described the path from the workshop discussion to the next internal planning conversation. The recorder asked the delivery group to explain the terminology used for the trial workflow in plain language. The chair asked the field support group to preserve the assumptions behind the process diagram when describing the intake process. Participants considered how a colleague unfamiliar with the handover checklist would interpret the examples in the discussion map. A delegate from delivery asked whether the archive layout had been described clearly enough for the next handover. Several participants used the weekly forum discussion to separate immediate work on the rehearsal plan from later refinements. In the afternoon session, the chair invited quieter participants to add their observations about the onboarding guide. The chair noted that comments on the handover outline would be collected in the same order as the discussion. In the shared conference room, attendees checked that the workshop summary reflected the actual sequence of work around the rehearsal plan. The quality delegate described the background to the review sequence and pointed to a relevant passage in the rehearsal notes. After deliberation, the committee approved the proposal. The group used a pause in the agenda to check the order of activities associated with the intake process.",
+      "facts": {
+        "codename": "Thamela",
+        "owner": "Nidakon Zopekar",
+        "budget": 441971,
+        "decision": "approved"
+      },
+      "available": true
+    },
+    {
+      "id": 2,
+      "text": "Section 2: project review\nThe project codename is Zopeketh. The conversation returned to the draft agenda when attendees sought a concrete example of the review sequence. The group compared the workshop narrative with the handover outline to identify places needing better explanation. During the planning room exchange, participants asked for a clearer distinction between observation and assumption. The chair used the rehearsal notes to distinguish a practical concern about workshop feedback from a general planning question. The recorder asked the customer research group to explain the terminology used for the intake process in plain language. A short exchange about the feedback channel led the field support group to request clearer labels on the rehearsal notes. The project budget is USD 789,199. The facilitator linked the remarks about the review sequence to the practical examples already collected in the handover outline. The facilitator summarized the comments on the review sequence and invited corrections from the delivery representatives. After deliberation, the committee deferred the proposal. Attendees considered whether the language about the archive layout in the workshop summary would be clear to a new colleague. The group compared the workshop narrative with the discussion map to identify places needing better explanation. A short exchange about workshop feedback led the delivery group to request clearer labels on the workshop summary. Vazulis Febareth is the accountable owner of this project. In the planning room, attendees checked that the process diagram reflected the actual sequence of work around the handover checklist. The delivery group discussed workshop feedback in the weekly forum, using the discussion map to keep the conversation concrete. The conversation returned to the sample checklist when attendees sought a concrete example of the archive layout. The chair asked the service design group to preserve the assumptions behind the handover outline when describing the trial workflow. The group used a pause in the agenda to check the order of activities associated with the rehearsal plan. Participants considered how a colleague unfamiliar with the intake process would interpret the examples in the handover outline. The recorder added a clarification about the handover checklist after the workplace systems representatives examined the discussion map.",
+      "facts": {
+        "codename": "Zopeketh",
+        "owner": "Vazulis Febareth",
+        "budget": 789199,
+        "decision": "deferred"
+      },
+      "available": true
+    },
+    {
+      "id": 3,
+      "text": "Section 3: project review\nRubaror Mepekel is the accountable owner of this project. The group used a pause in the agenda to check the order of activities associated with the trial workflow. Participants compared the handover outline with the previous workshop record before considering the internal demonstration. The recorder asked the delivery group to explain the terminology used for the rehearsal plan in plain language. The service design delegate described the background to the feedback channel and pointed to a relevant passage in the annotated sketch. The project codename is Menison. The quality group discussed the feedback channel in the weekly forum, using the rehearsal notes to keep the conversation concrete. In the afternoon session, the chair invited quieter participants to add their observations about the support rota. During the design studio exchange, participants asked for a clearer distinction between observation and assumption. The customer research group discussed the rehearsal plan in the afternoon session, using the process diagram to keep the conversation concrete. During the remote workshop exchange, participants asked for a clearer distinction between observation and assumption. Several participants used the shared conference room discussion to separate immediate work on the archive layout from later refinements. Discussion of the archive layout stayed focused on what the delivery group could demonstrate in the design studio. The project budget is USD 751,521. A delegate from operations asked whether the rehearsal plan had been described clearly enough for the next handover. The conversation returned to the handover outline when attendees sought a concrete example of the trial workflow. A comparison of workshop examples helped the group explain the reporting cadence using the annotations on the discussion map. The quality group agreed that the explanation of the rehearsal plan should remain readable outside the workshop. After deliberation, the committee approved the proposal. The conversation returned to the draft agenda when attendees sought a concrete example of workshop feedback. The recorder captured the operations perspective on the onboarding guide without treating the discussion as a new commitment. A short exchange about the review sequence led the operations group to request clearer labels on the sample checklist.",
+      "facts": {
+        "codename": "Menison",
+        "owner": "Rubaror Mepekel",
+        "budget": 751521,
+        "decision": "approved"
+      },
+      "available": false
+    },
+    {
+      "id": 4,
+      "text": "Section 4: project review\nAfter deliberation, the committee rejected the proposal. Participants in the planning room discussed which details of the archive layout belonged in the next version of the rehearsal notes. The group used a pause in the agenda to check the order of activities associated with the intake process. The recorder asked the operations group to explain the terminology used for the intake process in plain language. The recorder captured the operations perspective on the intake process without treating the discussion as a new commitment. The project budget is USD 546,747. The operations representatives checked the wording around the reporting cadence before the recorder closed that agenda item. The project codename is Thapekar. The chair asked the workplace systems group to preserve the assumptions behind the workshop summary when describing the archive layout. In the remote workshop, the chair invited quieter participants to add their observations about the review sequence. Participants in the afternoon session discussed which details of the onboarding guide belonged in the next version of the discussion map. The recorder captured the workplace systems perspective on the handover checklist without treating the discussion as a new commitment. Thabaren Mebareth is the accountable owner of this project. The quality representatives checked the wording around the reporting cadence before the recorder closed that agenda item. The operations group discussed the trial workflow in the remote workshop, using the annotated sketch to keep the conversation concrete. The chair noted that comments on the draft agenda would be collected in the same order as the discussion. Participants compared the process diagram with the previous workshop record before considering the rehearsal plan. In the planning room, attendees checked that the annotated sketch reflected the actual sequence of work around the trial workflow. The platform planning representatives checked the wording around the review sequence before the recorder closed that agenda item. The group compared the workshop narrative with the handover outline to identify places needing better explanation. The group used a pause in the agenda to check the order of activities associated with the archive layout.",
+      "facts": {
+        "codename": "Thapekar",
+        "owner": "Thabaren Mebareth",
+        "budget": 546747,
+        "decision": "rejected"
+      },
+      "available": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "kind": "lookup",
+      "field": "decision",
+      "question": "What was decided about the proposal in section 1?",
+      "answer": "approved",
+      "target_sections": [
+        1
+      ]
+    },
+    {
+      "id": "2",
+      "kind": "lookup",
+      "field": "codename",
+      "question": "What is the project codename in section 2?",
+      "answer": "Zopeketh",
+      "target_sections": [
+        2
+      ]
+    },
+    {
+      "id": "3",
+      "kind": "lookup",
+      "field": "owner",
+      "question": "Who owns the project in section 3?",
+      "answer": "Rubaror Mepekel",
+      "target_sections": [
+        3
+      ]
+    },
+    {
+      "id": "4",
+      "kind": "lookup",
+      "field": "budget",
+      "question": "What budget was set for the project in section 4?",
+      "answer": 546747,
+      "target_sections": [
+        4
+      ]
+    }
+  ]
+}

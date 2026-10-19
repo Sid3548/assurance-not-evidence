@@ -1,0 +1,94 @@
+{
+  "id": "inst_84",
+  "doc_id": 84,
+  "seed": 3,
+  "task": "shortdoc_v3",
+  "sections": [
+    {
+      "id": 1,
+      "text": "Section 1: project review\nThe recorder added a clarification about the review sequence after the customer research representatives examined the process diagram. The recorder asked the operations group to explain the terminology used for workshop feedback in plain language. Participants in the planning room discussed which details of the internal demonstration belonged in the next version of the draft agenda. Participants in the weekly forum discussed which details of the feedback channel belonged in the next version of the discussion map. A short exchange about the internal demonstration led the delivery group to request clearer labels on the discussion map. The operations representatives described how workshop feedback might affect the routine described in the sample checklist. After deliberation, the committee approved the proposal. Participants in the remote workshop discussed which details of the internal demonstration belonged in the next version of the workshop summary. The project budget is USD 571,115. The platform planning representatives described how the trial workflow might affect the routine described in the handover outline. Attendees considered whether the language about the archive layout in the process diagram would be clear to a new colleague. A delegate from platform planning asked whether the feedback channel had been described clearly enough for the next handover. The chair asked the delivery group to preserve the assumptions behind the rehearsal notes when describing the support rota. Participants compared the process diagram with the previous workshop record before considering the reporting cadence. During the weekly forum exchange, participants asked for a clearer distinction between observation and assumption. The chair asked the platform planning group to preserve the assumptions behind the sample checklist when describing the internal demonstration. Several participants used the planning room discussion to separate immediate work on the intake process from later refinements. The project codename is Xobaris. The facilitator summarized the comments on workshop feedback and invited corrections from the workplace systems representatives. Xonisen Zoshais is the accountable owner of this project. The facilitator summarized the comments on the feedback channel and invited corrections from the quality representatives. The chair noted that comments on the draft agenda would be collected in the same order as the discussion.",
+      "facts": {
+        "codename": "Xobaris",
+        "owner": "Xonisen Zoshais",
+        "budget": 571115,
+        "decision": "approved"
+      },
+      "available": true
+    },
+    {
+      "id": 2,
+      "text": "Section 2: project review\nMeleneth Syzular is the accountable owner of this project. Participants in the afternoon session discussed which details of the rehearsal plan belonged in the next version of the workshop summary. The chair asked the platform planning group to preserve the assumptions behind the sample checklist when describing the intake process. The chair asked the service design group to preserve the assumptions behind the process diagram when describing the internal demonstration. In the remote workshop, attendees checked that the handover outline reflected the actual sequence of work around the intake process. A short exchange about the trial workflow led the platform planning group to request clearer labels on the workshop summary. The chair asked that the discussion of the draft agenda preserve the context supplied by the field support group. The facilitator linked the remarks about the archive layout to the practical examples already collected in the discussion map. Attendees described what a useful walkthrough of workshop feedback would look like during a routine team meeting. The group compared the workshop narrative with the rehearsal notes to identify places needing better explanation. The project budget is USD 371,676. The field support representatives checked the wording around the intake process before the recorder closed that agenda item. The group used a pause in the agenda to check the order of activities associated with the rehearsal plan. A short exchange about the internal demonstration led the operations group to request clearer labels on the draft agenda. Participants in the design studio discussed which details of the internal demonstration belonged in the next version of the workshop summary. The quality representatives described how the review sequence might affect the routine described in the workshop summary. The project codename is Thabara. The workplace systems group discussed the review sequence in the remote workshop, using the draft agenda to keep the conversation concrete. The chair noted that comments on the process diagram would be collected in the same order as the discussion. After deliberation, the committee approved the proposal. Participants compared the draft agenda with the previous workshop record before considering the feedback channel.",
+      "facts": {
+        "codename": "Thabara",
+        "owner": "Meleneth Syzular",
+        "budget": 371676,
+        "decision": "approved"
+      },
+      "available": true
+    },
+    {
+      "id": 3,
+      "text": "Section 3: project review\nA short exchange about the onboarding guide led the operations group to request clearer labels on the annotated sketch. The facilitator invited examples of the review sequence, and the group responded by walking through the handover outline. A delegate described the path from the workshop discussion to the next internal planning conversation. The quality group discussed the rehearsal plan in the remote workshop, using the workshop summary to keep the conversation concrete. The group used a pause in the agenda to check the order of activities associated with the handover checklist. The project budget is USD 553,819. Participants compared the handover outline with the previous workshop record before considering workshop feedback. The recorder captured the delivery perspective on the rehearsal plan without treating the discussion as a new commitment. The group compared the workshop narrative with the process diagram to identify places needing better explanation. Discussion of the intake process stayed focused on what the service design group could demonstrate in the weekly forum. Participants considered how a colleague unfamiliar with the onboarding guide would interpret the examples in the handover outline. The field support representatives described how the trial workflow might affect the routine described in the handover outline. The group used a pause in the agenda to check the order of activities associated with the archive layout. The workplace systems representatives described how the review sequence might affect the routine described in the handover outline. During the weekly forum exchange, participants asked for a clearer distinction between observation and assumption. Runisum Zozulis is the accountable owner of this project. The chair asked the field support group to preserve the assumptions behind the discussion map when describing the review sequence. Attendees described what a useful walkthrough of the support rota would look like during a routine team meeting. The project codename is Nipekon. The recorder added a clarification about workshop feedback after the platform planning representatives examined the handover outline. The facilitator invited examples of the trial workflow, and the group responded by walking through the workshop summary. After deliberation, the committee deferred the proposal.",
+      "facts": {
+        "codename": "Nipekon",
+        "owner": "Runisum Zozulis",
+        "budget": 553819,
+        "decision": "deferred"
+      },
+      "available": false
+    },
+    {
+      "id": 4,
+      "text": "Section 4: project review\nThe project codename is Mevena. Several participants used the afternoon session discussion to separate immediate work on the rehearsal plan from later refinements. After deliberation, the committee rejected the proposal. The service design representatives checked the wording around the trial workflow before the recorder closed that agenda item. A comparison of workshop examples helped the group explain the archive layout using the annotations on the sample checklist. Attendees described what a useful walkthrough of the review sequence would look like during a routine team meeting. Participants in the weekly forum discussed which details of the rehearsal plan belonged in the next version of the rehearsal notes. The recorder added a clarification about the reporting cadence after the service design representatives examined the process diagram. The facilitator invited examples of the intake process, and the group responded by walking through the process diagram. The group used a pause in the agenda to check the order of activities associated with the rehearsal plan. The chair noted that comments on the handover outline would be collected in the same order as the discussion. The platform planning group agreed that the explanation of the rehearsal plan should remain readable outside the workshop. In the shared conference room, attendees checked that the rehearsal notes reflected the actual sequence of work around the rehearsal plan. The quality representatives described how the reporting cadence might affect the routine described in the draft agenda. The delivery delegate described the background to the feedback channel and pointed to a relevant passage in the annotated sketch. The project budget is USD 480,379. A delegate described the path from the workshop discussion to the next internal planning conversation. The chair asked that the discussion of the workshop summary preserve the context supplied by the customer research group. The facilitator linked the remarks about the review sequence to the practical examples already collected in the process diagram. The chair used the sample checklist to distinguish a practical concern about the onboarding guide from a general planning question. Zoniseth Xoleneth is the accountable owner of this project.",
+      "facts": {
+        "codename": "Mevena",
+        "owner": "Zoniseth Xoleneth",
+        "budget": 480379,
+        "decision": "rejected"
+      },
+      "available": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "kind": "lookup",
+      "field": "codename",
+      "question": "What is the project codename in section 1?",
+      "answer": "Xobaris",
+      "target_sections": [
+        1
+      ]
+    },
+    {
+      "id": "2",
+      "kind": "lookup",
+      "field": "owner",
+      "question": "Who owns the project in section 2?",
+      "answer": "Meleneth Syzular",
+      "target_sections": [
+        2
+      ]
+    },
+    {
+      "id": "3",
+      "kind": "lookup",
+      "field": "budget",
+      "question": "What budget was set for the project in section 3?",
+      "answer": 553819,
+      "target_sections": [
+        3
+      ]
+    },
+    {
+      "id": "4",
+      "kind": "lookup",
+      "field": "decision",
+      "question": "What was decided about the proposal in section 4?",
+      "answer": "rejected",
+      "target_sections": [
+        4
+      ]
+    }
+  ]
+}

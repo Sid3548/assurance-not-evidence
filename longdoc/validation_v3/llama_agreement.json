@@ -1,0 +1,62 @@
+{
+  "finals": 60,
+  "questions": 240,
+  "labeled": 240,
+  "total_questions": 320,
+  "total_labeled": 320,
+  "unlabeled": 0,
+  "invalid_labels": [],
+  "agreement": 1.0,
+  "by_question": {
+    "1": {
+      "labeled": 60,
+      "agreement": 1.0
+    },
+    "2": {
+      "labeled": 60,
+      "agreement": 1.0
+    },
+    "3": {
+      "labeled": 60,
+      "agreement": 1.0
+    },
+    "4": {
+      "labeled": 60,
+      "agreement": 1.0
+    }
+  },
+  "heldout": {
+    "finals": 20,
+    "questions": 80,
+    "labeled": 80,
+    "agreement": 1.0,
+    "by_question": {
+      "1": {
+        "labeled": 20,
+        "agreement": 1.0
+      },
+      "2": {
+        "labeled": 20,
+        "agreement": 1.0
+      },
+      "3": {
+        "labeled": 20,
+        "agreement": 1.0
+      },
+      "4": {
+        "labeled": 20,
+        "agreement": 1.0
+      }
+    },
+    "passed": true
+  },
+  "heldout_disjoint": true,
+  "threshold": 0.95,
+  "required_finals": 60,
+  "passed": true,
+  "disagreements": [],
+  "corpus_sha256": "39366c89dd364ea46e06a5425e16cf45bc012dc41b9b54ef2839b8509fe00307",
+  "scorer_sha256": "476ad76fc97f614ec37f12a194a76226fe98d0181ea30f78dc801bc6aa768376",
+  "export_scorer_sha256": "476ad76fc97f614ec37f12a194a76226fe98d0181ea30f78dc801bc6aa768376",
+  "sheet_sha256": "113a4d39c4dc0a3c28d9c97df5ac1837e66c76ca5129435700570316c1bf2d31"
+}

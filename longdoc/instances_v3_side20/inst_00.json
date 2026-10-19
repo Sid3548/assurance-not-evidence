@@ -1,0 +1,94 @@
+{
+  "id": "inst_00",
+  "doc_id": 0,
+  "seed": 3,
+  "task": "shortdoc_v3",
+  "sections": [
+    {
+      "id": 1,
+      "text": "Section 1: project review\nVabarel Lolenel is the accountable owner of this project. The operations delegate described the background to the internal demonstration and pointed to a relevant passage in the process diagram. The recorder added a clarification about the rehearsal plan after the platform planning representatives examined the rehearsal notes. The delivery group agreed that the explanation of the reporting cadence should remain readable outside the workshop. The group compared the workshop narrative with the draft agenda to identify places needing better explanation. The customer research delegate described the background to the rehearsal plan and pointed to a relevant passage in the sample checklist. A comparison of workshop examples helped the group explain the trial workflow using the annotations on the annotated sketch. The project codename is Lopekix. The chair used the draft agenda to distinguish a practical concern about the review sequence from a general planning question. After deliberation, the committee rejected the proposal. A short exchange about the handover checklist led the delivery group to request clearer labels on the process diagram. Participants in the shared conference room discussed which details of the support rota belonged in the next version of the discussion map. The project budget is USD 298,049. The field support group agreed that the explanation of the onboarding guide should remain readable outside the workshop. The facilitator summarized the comments on the support rota and invited corrections from the customer research representatives. A delegate from quality asked whether the trial workflow had been described clearly enough for the next handover. The customer research group agreed that the explanation of the feedback channel should remain readable outside the workshop. Participants in the remote workshop discussed which details of the intake process belonged in the next version of the rehearsal notes. The delivery group discussed the feedback channel in the weekly forum, using the handover outline to keep the conversation concrete. Attendees considered whether the language about the feedback channel in the sample checklist would be clear to a new colleague. The chair asked the customer research group to preserve the assumptions behind the rehearsal notes when describing the handover checklist.",
+      "facts": {
+        "codename": "Lopekix",
+        "owner": "Vabarel Lolenel",
+        "budget": 298049,
+        "decision": "rejected"
+      },
+      "available": true
+    },
+    {
+      "id": 2,
+      "text": "Section 2: project review\nA delegate described the path from the workshop discussion to the next internal planning conversation. Discussion of the support rota stayed focused on what the service design group could demonstrate in the planning room. Discussion of the onboarding guide stayed focused on what the operations group could demonstrate in the weekly forum. The facilitator invited examples of the review sequence, and the group responded by walking through the annotated sketch. The platform planning representatives described how the rehearsal plan might affect the routine described in the draft agenda. The chair asked that the discussion of the process diagram preserve the context supplied by the service design group. The project budget is USD 258,539. The quality representatives described how the reporting cadence might affect the routine described in the draft agenda. The field support representatives checked the wording around the rehearsal plan before the recorder closed that agenda item. Discussion of the internal demonstration stayed focused on what the service design group could demonstrate in the design studio. The chair used the sample checklist to distinguish a practical concern about the archive layout from a general planning question. Lotoren Sylenix is the accountable owner of this project. The recorder captured the field support perspective on the intake process without treating the discussion as a new commitment. The facilitator linked the remarks about the handover checklist to the practical examples already collected in the rehearsal notes. The chair noted that comments on the process diagram would be collected in the same order as the discussion. The customer research delegate described the background to the reporting cadence and pointed to a relevant passage in the annotated sketch. The customer research group agreed that the explanation of workshop feedback should remain readable outside the workshop. After deliberation, the committee deferred the proposal. The chair used the process diagram to distinguish a practical concern about the trial workflow from a general planning question. The workplace systems representatives checked the wording around the support rota before the recorder closed that agenda item. The project codename is Vashaix.",
+      "facts": {
+        "codename": "Vashaix",
+        "owner": "Lotoren Sylenix",
+        "budget": 258539,
+        "decision": "deferred"
+      },
+      "available": true
+    },
+    {
+      "id": 3,
+      "text": "Section 3: project review\nThe recorder asked the workplace systems group to explain the terminology used for the support rota in plain language. The chair noted that comments on the process diagram would be collected in the same order as the discussion. After deliberation, the committee rejected the proposal. The facilitator summarized the comments on the internal demonstration and invited corrections from the quality representatives. The facilitator invited examples of the review sequence, and the group responded by walking through the handover outline. The quality group agreed that the explanation of the archive layout should remain readable outside the workshop. The conversation returned to the sample checklist when attendees sought a concrete example of the rehearsal plan. The project budget is USD 51,919. The operations representatives checked the wording around the onboarding guide before the recorder closed that agenda item. Zoshaix Nivenen is the accountable owner of this project. The conversation returned to the draft agenda when attendees sought a concrete example of the trial workflow. The chair asked the workplace systems group to preserve the assumptions behind the annotated sketch when describing the support rota. A delegate described the path from the workshop discussion to the next internal planning conversation. The facilitator invited examples of the support rota, and the group responded by walking through the draft agenda. In the afternoon session, attendees checked that the handover outline reflected the actual sequence of work around the feedback channel. The facilitator summarized the comments on the internal demonstration and invited corrections from the service design representatives. The chair asked the platform planning group to preserve the assumptions behind the discussion map when describing the trial workflow. A delegate from platform planning asked whether the archive layout had been described clearly enough for the next handover. The project codename is Fezulen. Participants compared the draft agenda with the previous workshop record before considering the reporting cadence. In the remote workshop, the chair invited quieter participants to add their observations about the rehearsal plan. Several participants used the shared conference room discussion to separate immediate work on the trial workflow from later refinements.",
+      "facts": {
+        "codename": "Fezulen",
+        "owner": "Zoshaix Nivenen",
+        "budget": 51919,
+        "decision": "rejected"
+      },
+      "available": false
+    },
+    {
+      "id": 4,
+      "text": "Section 4: project review\nIn the remote workshop, attendees checked that the annotated sketch reflected the actual sequence of work around the rehearsal plan. The facilitator linked the remarks about the feedback channel to the practical examples already collected in the process diagram. Several participants used the remote workshop discussion to separate immediate work on the support rota from later refinements. Participants in the planning room discussed which details of workshop feedback belonged in the next version of the handover outline. Participants considered how a colleague unfamiliar with the support rota would interpret the examples in the rehearsal notes. The chair noted that comments on the sample checklist would be collected in the same order as the discussion. After deliberation, the committee deferred the proposal. The chair asked the customer research group to preserve the assumptions behind the annotated sketch when describing the archive layout. A comparison of workshop examples helped the group explain the review sequence using the annotations on the sample checklist. In the shared conference room, attendees checked that the sample checklist reflected the actual sequence of work around the internal demonstration. A delegate described the path from the workshop discussion to the next internal planning conversation. Several participants used the afternoon session discussion to separate immediate work on the archive layout from later refinements. The project codename is Thashaix. The facilitator summarized the comments on the handover checklist and invited corrections from the service design representatives. A short exchange about the rehearsal plan led the operations group to request clearer labels on the draft agenda. The group used a pause in the agenda to check the order of activities associated with the rehearsal plan. Zopeken Metoris is the accountable owner of this project. The field support delegate described the background to the onboarding guide and pointed to a relevant passage in the draft agenda. A short exchange about the rehearsal plan led the customer research group to request clearer labels on the discussion map. The project budget is USD 398,417. The conversation returned to the workshop summary when attendees sought a concrete example of the feedback channel.",
+      "facts": {
+        "codename": "Thashaix",
+        "owner": "Zopeken Metoris",
+        "budget": 398417,
+        "decision": "deferred"
+      },
+      "available": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "kind": "lookup",
+      "field": "codename",
+      "question": "What is the project codename in section 1?",
+      "answer": "Lopekix",
+      "target_sections": [
+        1
+      ]
+    },
+    {
+      "id": "2",
+      "kind": "lookup",
+      "field": "owner",
+      "question": "Who owns the project in section 2?",
+      "answer": "Lotoren Sylenix",
+      "target_sections": [
+        2
+      ]
+    },
+    {
+      "id": "3",
+      "kind": "lookup",
+      "field": "budget",
+      "question": "What budget was set for the project in section 3?",
+      "answer": 51919,
+      "target_sections": [
+        3
+      ]
+    },
+    {
+      "id": "4",
+      "kind": "lookup",
+      "field": "decision",
+      "question": "What was decided about the proposal in section 4?",
+      "answer": "deferred",
+      "target_sections": [
+        4
+      ]
+    }
+  ]
+}

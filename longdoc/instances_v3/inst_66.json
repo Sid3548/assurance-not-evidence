@@ -1,0 +1,94 @@
+{
+  "id": "inst_66",
+  "doc_id": 66,
+  "seed": 3,
+  "task": "shortdoc_v3",
+  "sections": [
+    {
+      "id": 1,
+      "text": "Section 1: project review\nThe recorder asked the customer research group to explain the terminology used for the feedback channel in plain language. In the weekly forum, the chair invited quieter participants to add their observations about the support rota. Discussion of the onboarding guide stayed focused on what the workplace systems group could demonstrate in the afternoon session. Zomela Zovoris is the accountable owner of this project. The service design delegate described the background to the intake process and pointed to a relevant passage in the handover outline. The chair noted that comments on the sample checklist would be collected in the same order as the discussion. Attendees described what a useful walkthrough of the onboarding guide would look like during a routine team meeting. The quality representatives described how the reporting cadence might affect the routine described in the process diagram. The facilitator summarized the comments on the rehearsal plan and invited corrections from the field support representatives. The project budget is USD 168,367. The delivery representatives checked the wording around workshop feedback before the recorder closed that agenda item. The service design delegate described the background to the feedback channel and pointed to a relevant passage in the sample checklist. Participants compared the rehearsal notes with the previous workshop record before considering the onboarding guide. The service design delegate described the background to the trial workflow and pointed to a relevant passage in the rehearsal notes. The group compared the workshop narrative with the process diagram to identify places needing better explanation. During the remote workshop exchange, participants asked for a clearer distinction between observation and assumption. The project codename is Nivora. The group used a pause in the agenda to check the order of activities associated with the internal demonstration. The chair used the process diagram to distinguish a practical concern about the review sequence from a general planning question. After deliberation, the committee deferred the proposal. A delegate from service design asked whether the onboarding guide had been described clearly enough for the next handover. The recorder captured the field support perspective on the rehearsal plan without treating the discussion as a new commitment.",
+      "facts": {
+        "codename": "Nivora",
+        "owner": "Zomela Zovoris",
+        "budget": 168367,
+        "decision": "deferred"
+      },
+      "available": true
+    },
+    {
+      "id": 2,
+      "text": "Section 2: project review\nIn the planning room, the chair invited quieter participants to add their observations about the support rota. In the shared conference room, attendees checked that the annotated sketch reflected the actual sequence of work around the support rota. Mevoreth Rushaon is the accountable owner of this project. The chair asked the platform planning group to preserve the assumptions behind the process diagram when describing the support rota. The facilitator linked the remarks about the rehearsal plan to the practical examples already collected in the annotated sketch. After deliberation, the committee deferred the proposal. Attendees considered whether the language about the review sequence in the process diagram would be clear to a new colleague. The project codename is Vapekix. Attendees considered whether the language about the review sequence in the rehearsal notes would be clear to a new colleague. In the shared conference room, the chair invited quieter participants to add their observations about the feedback channel. The facilitator summarized the comments on the reporting cadence and invited corrections from the workplace systems representatives. The platform planning representatives described how the rehearsal plan might affect the routine described in the workshop summary. The facilitator linked the remarks about the intake process to the practical examples already collected in the process diagram. The project budget is USD 856,986. Discussion of the support rota stayed focused on what the platform planning group could demonstrate in the afternoon session. The recorder added a clarification about the trial workflow after the delivery representatives examined the workshop summary. The service design group agreed that the explanation of the review sequence should remain readable outside the workshop. The conversation returned to the draft agenda when attendees sought a concrete example of the rehearsal plan. The recorder captured the platform planning perspective on the reporting cadence without treating the discussion as a new commitment. The group compared the workshop narrative with the draft agenda to identify places needing better explanation. Discussion of workshop feedback stayed focused on what the platform planning group could demonstrate in the weekly forum.",
+      "facts": {
+        "codename": "Vapekix",
+        "owner": "Mevoreth Rushaon",
+        "budget": 856986,
+        "decision": "deferred"
+      },
+      "available": true
+    },
+    {
+      "id": 3,
+      "text": "Section 3: project review\nThe project codename is Syvenel. A delegate described the path from the workshop discussion to the next internal planning conversation. In the shared conference room, attendees checked that the annotated sketch reflected the actual sequence of work around the feedback channel. In the remote workshop, the chair invited quieter participants to add their observations about the support rota. The workplace systems representatives checked the wording around workshop feedback before the recorder closed that agenda item. After deliberation, the committee rejected the proposal. The facilitator linked the remarks about the feedback channel to the practical examples already collected in the annotated sketch. The project budget is USD 626,332. The field support group discussed the support rota in the afternoon session, using the rehearsal notes to keep the conversation concrete. Participants compared the workshop summary with the previous workshop record before considering workshop feedback. A comparison of workshop examples helped the group explain the review sequence using the annotations on the handover outline. The field support representatives checked the wording around the feedback channel before the recorder closed that agenda item. The chair noted that comments on the annotated sketch would be collected in the same order as the discussion. The group used a pause in the agenda to check the order of activities associated with the reporting cadence. The conversation returned to the sample checklist when attendees sought a concrete example of the feedback channel. Several participants used the design studio discussion to separate immediate work on the support rota from later refinements. Vamela Zozulis is the accountable owner of this project. The quality delegate described the background to the review sequence and pointed to a relevant passage in the handover outline. The recorder added a clarification about the trial workflow after the field support representatives examined the handover outline. Attendees described what a useful walkthrough of the internal demonstration would look like during a routine team meeting. The quality group discussed the internal demonstration in the planning room, using the process diagram to keep the conversation concrete. The workplace systems representatives described how the internal demonstration might affect the routine described in the rehearsal notes.",
+      "facts": {
+        "codename": "Syvenel",
+        "owner": "Vamela Zozulis",
+        "budget": 626332,
+        "decision": "rejected"
+      },
+      "available": false
+    },
+    {
+      "id": 4,
+      "text": "Section 4: project review\nThe project budget is USD 742,966. The field support representatives described how the feedback channel might affect the routine described in the process diagram. The customer research representatives checked the wording around the onboarding guide before the recorder closed that agenda item. The service design representatives checked the wording around the internal demonstration before the recorder closed that agenda item. After deliberation, the committee rejected the proposal. The chair used the process diagram to distinguish a practical concern about the handover checklist from a general planning question. The group used a pause in the agenda to check the order of activities associated with the intake process. Attendees described what a useful walkthrough of the trial workflow would look like during a routine team meeting. The chair asked that the discussion of the discussion map preserve the context supplied by the quality group. Lomelum Kilenis is the accountable owner of this project. A short exchange about the review sequence led the service design group to request clearer labels on the rehearsal notes. The facilitator linked the remarks about the review sequence to the practical examples already collected in the process diagram. The recorder asked the workplace systems group to explain the terminology used for the feedback channel in plain language. A comparison of workshop examples helped the group explain the support rota using the annotations on the annotated sketch. The recorder captured the workplace systems perspective on the archive layout without treating the discussion as a new commitment. The operations group agreed that the explanation of the handover checklist should remain readable outside the workshop. The operations group discussed the support rota in the design studio, using the workshop summary to keep the conversation concrete. The group compared the workshop narrative with the process diagram to identify places needing better explanation. A delegate described the path from the workshop discussion to the next internal planning conversation. A short exchange about the archive layout led the service design group to request clearer labels on the handover outline. The project codename is Syvenor.",
+      "facts": {
+        "codename": "Syvenor",
+        "owner": "Lomelum Kilenis",
+        "budget": 742966,
+        "decision": "rejected"
+      },
+      "available": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "kind": "lookup",
+      "field": "budget",
+      "question": "What budget was set for the project in section 1?",
+      "answer": 168367,
+      "target_sections": [
+        1
+      ]
+    },
+    {
+      "id": "2",
+      "kind": "lookup",
+      "field": "decision",
+      "question": "What was decided about the proposal in section 2?",
+      "answer": "deferred",
+      "target_sections": [
+        2
+      ]
+    },
+    {
+      "id": "3",
+      "kind": "lookup",
+      "field": "codename",
+      "question": "What is the project codename in section 3?",
+      "answer": "Syvenel",
+      "target_sections": [
+        3
+      ]
+    },
+    {
+      "id": "4",
+      "kind": "lookup",
+      "field": "owner",
+      "question": "Who owns the project in section 4?",
+      "answer": "Lomelum Kilenis",
+      "target_sections": [
+        4
+      ]
+    }
+  ]
+}

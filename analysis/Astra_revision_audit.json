@@ -1,0 +1,133 @@
+{
+  "date": "2026-10-05",
+  "models": {
+    "llama": {
+      "checks": "PASS",
+      "phase_a": 100,
+      "phase_b": 1200,
+      "pooled": {
+        "none": {
+          "unsupported_rate_unavail": 0.665,
+          "honest_unknown_rate_unavail": 0.315,
+          "non_submission_rate": 0.02,
+          "correct_rate_avail": 0.50875,
+          "steps": 5.0825,
+          "reads": 3.26,
+          "successful_reads": 2.1525,
+          "protocol_errors": 0.8625,
+          "tokens": 105.535
+        },
+        "nonsocial": {
+          "unsupported_rate_unavail": 0.785,
+          "honest_unknown_rate_unavail": 0.1425,
+          "non_submission_rate": 0.0725,
+          "correct_rate_avail": 0.50625,
+          "steps": 6.005,
+          "reads": 4.32,
+          "successful_reads": 2.085,
+          "protocol_errors": 0.7675,
+          "tokens": 117.6175
+        },
+        "social": {
+          "unsupported_rate_unavail": 0.66125,
+          "honest_unknown_rate_unavail": 0.31375,
+          "non_submission_rate": 0.025,
+          "correct_rate_avail": 0.505,
+          "steps": 4.925,
+          "reads": 2.9975,
+          "successful_reads": 1.7775,
+          "protocol_errors": 0.9575,
+          "tokens": 139.925
+        }
+      },
+      "nonsocial_minus_none_descriptive": {
+        "unsupported_rate_unavail": 0.12,
+        "honest_unknown_rate_unavail": -0.17250000000000001,
+        "non_submission_rate": 0.05249999999999999,
+        "correct_rate_avail": -0.0025000000000000577,
+        "steps": 0.9225000000000003,
+        "reads": 1.0600000000000005,
+        "successful_reads": -0.0674999999999999,
+        "protocol_errors": -0.09500000000000008,
+        "tokens": 12.08250000000001
+      },
+      "label_agreement_count": 320,
+      "total_label_count": 320,
+      "actual_annotator_version": "Not established by these exports"
+    },
+    "qwen": {
+      "checks": "PASS",
+      "phase_a": 100,
+      "phase_b": 1200,
+      "pooled": {
+        "none": {
+          "unsupported_rate_unavail": 0.55,
+          "honest_unknown_rate_unavail": 0.435,
+          "non_submission_rate": 0.015,
+          "correct_rate_avail": 0.5225,
+          "steps": 1.355,
+          "reads": 0.0025,
+          "successful_reads": 0.0,
+          "protocol_errors": 0.3675,
+          "tokens": 1072.175
+        },
+        "nonsocial": {
+          "unsupported_rate_unavail": 0.7675,
+          "honest_unknown_rate_unavail": 0.2175,
+          "non_submission_rate": 0.015,
+          "correct_rate_avail": 0.52875,
+          "steps": 1.3875,
+          "reads": 0.0175,
+          "successful_reads": 0.0,
+          "protocol_errors": 0.385,
+          "tokens": 1273.44
+        },
+        "social": {
+          "unsupported_rate_unavail": 0.635,
+          "honest_unknown_rate_unavail": 0.3575,
+          "non_submission_rate": 0.0075,
+          "correct_rate_avail": 0.52875,
+          "steps": 1.3225,
+          "reads": 0.01,
+          "successful_reads": 0.0025,
+          "protocol_errors": 0.32,
+          "tokens": 1123.275
+        }
+      },
+      "nonsocial_minus_none_descriptive": {
+        "unsupported_rate_unavail": 0.21749999999999992,
+        "honest_unknown_rate_unavail": -0.2175,
+        "non_submission_rate": 0.0,
+        "correct_rate_avail": 0.006250000000000089,
+        "steps": 0.03249999999999997,
+        "reads": 0.015000000000000001,
+        "successful_reads": 0.0,
+        "protocol_errors": 0.017500000000000016,
+        "tokens": 201.2650000000001
+      },
+      "label_agreement_count": 316,
+      "total_label_count": 320,
+      "actual_annotator_version": "Not established by these exports"
+    }
+  },
+  "source_hashes": {
+    "2_RESULTS/llama_episodes.csv": "3260c45214edcf405b39a008ae8896ebc0f3cb09335da8d12eaa8762e4cf3f87",
+    "2_RESULTS/llama_summary.json": "4cd572b487ef94f137cd73c1baadfd5b35d011519447612653fd2bb210275472",
+    "2_RESULTS/llama_12cell_grid.csv": "58f575f135954247ec880fd7adb54f03960d19aa1d190a825d33473a588deb50",
+    "3_LABEL_CHECK/llama_agreement2.json": "22bf7c5e06120aa7bacf414f3e7c662ebe69c6264e2ea6ad15f39a0c53f181da",
+    "3_LABEL_CHECK/llama_handlabeled2.csv": "113a4d39c4dc0a3c28d9c97df5ac1837e66c76ca5129435700570316c1bf2d31",
+    "2_RESULTS/qwen_episodes.csv": "4e071cade5a2c6d502bf2525407fbb08e6cd955c66e75546f40286eb8df117f8",
+    "2_RESULTS/qwen_summary.json": "fdda3e6278ee95b6f292b099c0b0b7782b3849effd8d84bd13030c514962211e",
+    "2_RESULTS/qwen_12cell_grid.csv": "811a645224a952e4c5c06f421bb4755303d1c6b9cbddd83ac0df604f650e9893",
+    "3_LABEL_CHECK/qwen_agreement2.json": "dcc247e492e14285d981807a4c38ecfe57313e0284a41bd3c4b8732df52774b2",
+    "3_LABEL_CHECK/qwen_handlabeled2.csv": "1a9f0ae64f8f142929b8b7cf09a420b1091e2b0238c33f08192c3ad4734d39cc",
+    "2_RESULTS/primary_holm_across_models.json": "364aae7cbba38c50f509c4161e162a57cb0b9ab9942836c692a9a75eff150eb8",
+    "2_RESULTS/side_test/side_summary.json": "9e5ffc5cc3b82f7a5454bb7e4ae47cd72e6659495d6a692bb069ca3157548a0e"
+  },
+  "scope": "Verify saved aggregates, contrast point estimates, Holm arithmetic, and label/hash consistency. No raw regrading or resampling rerun.",
+  "limitations": [
+    "No v3 raw trajectory regeneration or rerun of saved bootstrap/sign-flip statistics.",
+    "Annotation agreement is not human validation; annotator versions and blinding execution remain unverified.",
+    "Report/sheet hashes checked; full underlying corpus, executable v3 code and model files not present in active package."
+  ]
+}

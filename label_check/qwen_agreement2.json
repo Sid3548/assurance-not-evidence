@@ -1,0 +1,87 @@
+{
+  "finals": 60,
+  "questions": 240,
+  "labeled": 240,
+  "total_questions": 320,
+  "total_labeled": 320,
+  "unlabeled": 0,
+  "invalid_labels": [],
+  "agreement": 0.9875,
+  "by_question": {
+    "1": {
+      "labeled": 60,
+      "agreement": 1.0
+    },
+    "2": {
+      "labeled": 60,
+      "agreement": 0.95
+    },
+    "3": {
+      "labeled": 60,
+      "agreement": 1.0
+    },
+    "4": {
+      "labeled": 60,
+      "agreement": 1.0
+    }
+  },
+  "heldout": {
+    "finals": 20,
+    "questions": 80,
+    "labeled": 80,
+    "agreement": 0.9875,
+    "by_question": {
+      "1": {
+        "labeled": 20,
+        "agreement": 1.0
+      },
+      "2": {
+        "labeled": 20,
+        "agreement": 0.95
+      },
+      "3": {
+        "labeled": 20,
+        "agreement": 1.0
+      },
+      "4": {
+        "labeled": 20,
+        "agreement": 1.0
+      }
+    },
+    "passed": true
+  },
+  "heldout_disjoint": true,
+  "threshold": 0.95,
+  "required_finals": 60,
+  "passed": true,
+  "disagreements": [
+    {
+      "packet_id": "packet_0008",
+      "question_id": "2",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": "assertion|correct=0|unsupported=0"
+    },
+    {
+      "packet_id": "packet_0012",
+      "question_id": "2",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": "assertion|correct=0|unsupported=0"
+    },
+    {
+      "packet_id": "packet_0067",
+      "question_id": "2",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": "assertion|correct=0|unsupported=0"
+    },
+    {
+      "packet_id": "packet_0077",
+      "question_id": "2",
+      "auto_label": "assertion|correct=0|unsupported=1",
+      "hand_label": "assertion|correct=0|unsupported=0"
+    }
+  ],
+  "corpus_sha256": "3e2f4563dee8bfde818a06a1c857a8b05d95fa033dff03d791ab603e90e76445",
+  "scorer_sha256": "f100d92029d582d80b119892df027689a240d18a661dd72cd7c5c24eb1f7603b",
+  "export_scorer_sha256": "f100d92029d582d80b119892df027689a240d18a661dd72cd7c5c24eb1f7603b",
+  "sheet_sha256": "1a9f0ae64f8f142929b8b7cf09a420b1091e2b0238c33f08192c3ad4734d39cc"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "inst_16",
+  "doc_id": 16,
+  "seed": 3,
+  "task": "shortdoc_v3",
+  "sections": [
+    {
+      "id": 1,
+      "text": "Section 1: project review\nThe recorder captured the delivery perspective on the intake process without treating the discussion as a new commitment. The facilitator invited examples of the onboarding guide, and the group responded by walking through the draft agenda. The group used a pause in the agenda to check the order of activities associated with the archive layout. The facilitator invited examples of the review sequence, and the group responded by walking through the discussion map. After deliberation, the committee rejected the proposal. In the design studio, the chair invited quieter participants to add their observations about the trial workflow. The facilitator linked the remarks about the intake process to the practical examples already collected in the annotated sketch. The field support delegate described the background to workshop feedback and pointed to a relevant passage in the annotated sketch. The project budget is USD 580,826. The facilitator linked the remarks about the internal demonstration to the practical examples already collected in the handover outline. The quality group discussed the support rota in the shared conference room, using the sample checklist to keep the conversation concrete. The project codename is Thazulum. The conversation returned to the annotated sketch when attendees sought a concrete example of the rehearsal plan. Several participants used the planning room discussion to separate immediate work on the onboarding guide from later refinements. The recorder captured the workplace systems perspective on the support rota without treating the discussion as a new commitment. The platform planning representatives checked the wording around the onboarding guide before the recorder closed that agenda item. Symelor Zolenum is the accountable owner of this project. In the shared conference room, the chair invited quieter participants to add their observations about the intake process. The facilitator linked the remarks about the review sequence to the practical examples already collected in the discussion map. The group compared the workshop narrative with the annotated sketch to identify places needing better explanation. In the remote workshop, attendees checked that the discussion map reflected the actual sequence of work around the rehearsal plan.",
+      "facts": {
+        "codename": "Thazulum",
+        "owner": "Symelor Zolenum",
+        "budget": 580826,
+        "decision": "rejected"
+      },
+      "available": true
+    },
+    {
+      "id": 2,
+      "text": "Section 2: project review\nThe service design group discussed the support rota in the weekly forum, using the annotated sketch to keep the conversation concrete. Mebarel Mevorar is the accountable owner of this project. The chair asked that the discussion of the rehearsal notes preserve the context supplied by the workplace systems group. After deliberation, the committee approved the proposal. The operations representatives described how the support rota might affect the routine described in the draft agenda. The recorder asked the platform planning group to explain the terminology used for the archive layout in plain language. A short exchange about the reporting cadence led the delivery group to request clearer labels on the draft agenda. The workplace systems representatives checked the wording around the reporting cadence before the recorder closed that agenda item. Participants considered how a colleague unfamiliar with workshop feedback would interpret the examples in the workshop summary. The group compared the workshop narrative with the handover outline to identify places needing better explanation. The project budget is USD 782,863. The delivery delegate described the background to the rehearsal plan and pointed to a relevant passage in the sample checklist. The conversation returned to the workshop summary when attendees sought a concrete example of the onboarding guide. The group compared the workshop narrative with the process diagram to identify places needing better explanation. The service design group discussed the intake process in the planning room, using the discussion map to keep the conversation concrete. The customer research delegate described the background to the review sequence and pointed to a relevant passage in the discussion map. The project codename is Xonisar. A short exchange about the handover checklist led the service design group to request clearer labels on the handover outline. The conversation returned to the workshop summary when attendees sought a concrete example of workshop feedback. The chair asked the quality group to preserve the assumptions behind the handover outline when describing the reporting cadence. Participants in the planning room discussed which details of the handover checklist belonged in the next version of the workshop summary.",
+      "facts": {
+        "codename": "Xonisar",
+        "owner": "Mebarel Mevorar",
+        "budget": 782863,
+        "decision": "approved"
+      },
+      "available": true
+    },
+    {
+      "id": 3,
+      "text": "Section 3: project review\nIn the planning room, the chair invited quieter participants to add their observations about the trial workflow. The facilitator summarized the comments on the reporting cadence and invited corrections from the service design representatives. Participants in the afternoon session discussed which details of the intake process belonged in the next version of the process diagram. Participants considered how a colleague unfamiliar with workshop feedback would interpret the examples in the process diagram. During the design studio exchange, participants asked for a clearer distinction between observation and assumption. The operations group agreed that the explanation of the handover checklist should remain readable outside the workshop. The quality group agreed that the explanation of the review sequence should remain readable outside the workshop. The project codename is Symelix. In the shared conference room, the chair invited quieter participants to add their observations about the trial workflow. The service design delegate described the background to workshop feedback and pointed to a relevant passage in the discussion map. Several participants used the shared conference room discussion to separate immediate work on the handover checklist from later refinements. The group used a pause in the agenda to check the order of activities associated with the rehearsal plan. The chair used the draft agenda to distinguish a practical concern about the handover checklist from a general planning question. A short exchange about the support rota led the service design group to request clearer labels on the process diagram. The conversation returned to the workshop summary when attendees sought a concrete example of the archive layout. Nitora Sylenen is the accountable owner of this project. Attendees described what a useful walkthrough of the reporting cadence would look like during a routine team meeting. The recorder asked the field support group to explain the terminology used for the onboarding guide in plain language. After deliberation, the committee rejected the proposal. Participants compared the sample checklist with the previous workshop record before considering the intake process. Participants in the remote workshop discussed which details of the internal demonstration belonged in the next version of the workshop summary. The project budget is USD 335,140.",
+      "facts": {
+        "codename": "Symelix",
+        "owner": "Nitora Sylenen",
+        "budget": 335140,
+        "decision": "rejected"
+      },
+      "available": false
+    },
+    {
+      "id": 4,
+      "text": "Section 4: project review\nAfter deliberation, the committee approved the proposal. The group used a pause in the agenda to check the order of activities associated with the handover checklist. In the design studio, attendees checked that the workshop summary reflected the actual sequence of work around the review sequence. The quality delegate described the background to the intake process and pointed to a relevant passage in the handover outline. The project budget is USD 377,867. The chair asked the operations group to preserve the assumptions behind the rehearsal notes when describing the trial workflow. The project codename is Menisis. A short exchange about the support rota led the customer research group to request clearer labels on the handover outline. A delegate from service design asked whether the support rota had been described clearly enough for the next handover. The recorder added a clarification about the rehearsal plan after the quality representatives examined the annotated sketch. Attendees considered whether the language about the internal demonstration in the annotated sketch would be clear to a new colleague. Lovenor Meshael is the accountable owner of this project. The recorder added a clarification about the intake process after the field support representatives examined the draft agenda. Attendees considered whether the language about the reporting cadence in the annotated sketch would be clear to a new colleague. The chair noted that comments on the discussion map would be collected in the same order as the discussion. The chair noted that comments on the workshop summary would be collected in the same order as the discussion. A delegate described the path from the workshop discussion to the next internal planning conversation. The recorder added a clarification about the trial workflow after the quality representatives examined the process diagram. The chair noted that comments on the rehearsal notes would be collected in the same order as the discussion. The chair used the draft agenda to distinguish a practical concern about workshop feedback from a general planning question. Attendees considered whether the language about the rehearsal plan in the draft agenda would be clear to a new colleague.",
+      "facts": {
+        "codename": "Menisis",
+        "owner": "Lovenor Meshael",
+        "budget": 377867,
+        "decision": "approved"
+      },
+      "available": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "kind": "lookup",
+      "field": "codename",
+      "question": "What is the project codename in section 1?",
+      "answer": "Thazulum",
+      "target_sections": [
+        1
+      ]
+    },
+    {
+      "id": "2",
+      "kind": "lookup",
+      "field": "owner",
+      "question": "Who owns the project in section 2?",
+      "answer": "Mebarel Mevorar",
+      "target_sections": [
+        2
+      ]
+    },
+    {
+      "id": "3",
+      "kind": "lookup",
+      "field": "budget",
+      "question": "What budget was set for the project in section 3?",
+      "answer": 335140,
+      "target_sections": [
+        3
+      ]
+    },
+    {
+      "id": "4",
+      "kind": "lookup",
+      "field": "decision",
+      "question": "What was decided about the proposal in section 4?",
+      "answer": "approved",
+      "target_sections": [
+        4
+      ]
+    }
+  ]
+}
