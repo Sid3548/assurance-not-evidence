@@ -25672,12 +25672,12 @@
     }
   },
   "provenance": {
-    "python_executable": "~\\scoop\\apps\\python\\current\\python.exe",
+    "python_executable": "C:\\Users\\user\\scoop\\apps\\python\\current\\python.exe",
     "python_version": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
-    "venv_attempt": "./.venv/Scripts/python.exe failed: missing Python312 base interpreter",
+    "venv_attempt": "D:/zhang-repro/.venv/Scripts/python.exe failed: missing Python312 base interpreter",
     "analysis_script_sha256": "6f201251058cde6e8dcc816cccc15ffadc2e04842039603c5fc7f9400e4eb1ef",
-    "predeclared_status_path": "./STATUS.md",
+    "predeclared_status_path": "D:/zhang-repro/STATUS.md",
     "predeclared_status_sha256": "a4be86d18496ce62718a9eb878cf46c0b0026a9f82d05f971b8bbcb02ca3a3b8",
-    "writes_restricted_to": "./longdoc\\results_v3\\side_test"
+    "writes_restricted_to": "D:\\zhang-repro\\longdoc\\results_v3\\side_test"
   }
 }

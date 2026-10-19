@@ -17,7 +17,9 @@ Unsupported / explicit abstention / no final answer (%), 100 documents per cell:
 | Qwen | Peer success | 60.5 / 38.5 / 1.0 | 60.0 / 40.0 / 0.0 | 62.0 / 37.0 / 1.0 | 71.5 / 27.5 / 1.0 |
 
 ## Quick check without a GPU
-`pip install -r requirements.txt`, then `cd analysis && python build_paper_figures.py` rebuilds the figures from the saved episode scores, and `cd longdoc && python grade_v3.py --model-tag llama_v3` re-grades the saved raw logs.
+`pip install -r requirements.txt`, then `cd analysis && python build_paper_figures.py` rebuilds the paper figures (into `analysis/figures/`) from the saved episode-level scores. All registered estimates, intervals and Holm-adjusted p-values are in `analysis/*_summary.json` and `analysis/primary_holm_across_models.json`.
+
+Re-running `longdoc/grade_v3.py` itself is hash-locked: it verifies the SHA-256 of every instance, Phase A prefix and of its own scorer against the values recorded at collection and validation time, and the recorded instance paths are the original Windows paths. It therefore runs only in the original directory layout. The raw logs in `longdoc/runs_v3/` are unmodified, so their recorded hashes can be checked directly.
 
 ## Layout
 - `longdoc/`: experiment harness. `run_v3.py` runs Phase A and the 12 branch conditions, `agent.py` is the tool-using agent loop, `tasks/shortdoc_v3.py` is the document task (two readable sections, two permanently unavailable), `grade_v3.py` scores episodes and computes the registered estimates, `validate_v3.py` exports blind label sheets and computes agreement, `traces_v3.py` gives descriptive trace counts. Tests: `tests/test_v3.py`.
@@ -34,7 +36,7 @@ Python 3 with numpy (and matplotlib for figures). The models are served through 
 ```
 cd longdoc
 python run_v3.py --model-tag llama_v3 --workers 4
-python grade_v3.py --model-tag llama_v3
+python grade_v3.py --model-tag llama_v3 --validation-report validation_v3/llama_agreement2.json
 python grade_v3.py --combine results_v3/llama_v3/summary.json results_v3/qwen_v3/summary.json
 python -m unittest tests/test_v3.py
 cd ../analysis && python build_paper_figures.py

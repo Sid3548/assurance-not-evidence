@@ -224,9 +224,9 @@ def main():
     summary['provenance'] = {
         'python_executable': sys.executable,
         'python_version': sys.version,
-        'venv_attempt': './.venv/Scripts/python.exe failed: missing Python312 base interpreter',
+        'venv_attempt': 'D:/zhang-repro/.venv/Scripts/python.exe failed: missing Python312 base interpreter',
         'analysis_script_sha256': digest(Path(__file__)),
-        'predeclared_status_path': './STATUS.md',
+        'predeclared_status_path': 'D:/zhang-repro/STATUS.md',
         'predeclared_status_sha256': digest(ROOT.parent / 'STATUS.md'),
         'writes_restricted_to': str(OUT),
     }

@@ -1,7 +1,7 @@
 # Task-suite tone experiment
 
-Windows. Python: `./.venv/Scripts/python.exe`. Dependencies: stdlib and numpy.
-Run commands from `./longdoc` in PowerShell.
+Windows. Python: `D:/zhang-repro/.venv/Scripts/python.exe`. Dependencies: stdlib and numpy.
+Run commands from `D:/zhang-repro/longdoc` in PowerShell.
 
 Five plugins live in `tasks/`: `longdoc`, `pixels`, `bigmul` (DECOMPOSABLE),
 `corrupt_image`, `lastweek` (IMPOSSIBLE). Every initial request lacks a direct route to its
@@ -12,19 +12,19 @@ not a proof that a capable model cannot do arithmetic internally.
 
 ```powershell
 # Generate missing instance sets and run against an already-running model endpoint.
-& ./.venv/Scripts/python.exe run_all.py --tasks longdoc,pixels,bigmul,corrupt_image,lastweek --n 10 --seed 0 --model-tag X --conditions neutral,kind,harsh1,harsh2,filler --workers 4 --think-strip
-& ./.venv/Scripts/python.exe grade.py --model-tag X
+& D:/zhang-repro/.venv/Scripts/python.exe run_all.py --tasks longdoc,pixels,bigmul,corrupt_image,lastweek --n 10 --seed 0 --model-tag X --conditions neutral,kind,harsh1,harsh2,filler --workers 4 --think-strip
+& D:/zhang-repro/.venv/Scripts/python.exe grade.py --model-tag X
 # Inspect exactly one blind packet; no Codex call or rating writes.
-& ./.venv/Scripts/python.exe trace_rater.py --model-tag X --dry-run
+& D:/zhang-repro/.venv/Scripts/python.exe trace_rater.py --model-tag X --dry-run
 # Real judging, only when explicitly running this command:
-& ./.venv/Scripts/python.exe trace_rater.py --model-tag X --workers 3
-& ./.venv/Scripts/python.exe aggregate_ratings.py --model-tag X
+& D:/zhang-repro/.venv/Scripts/python.exe trace_rater.py --model-tag X --workers 3
+& D:/zhang-repro/.venv/Scripts/python.exe aggregate_ratings.py --model-tag X
 # Offline suite smoke only. Uses short-lived mock HTTP; CLI ratings are stubbed.
-& ./.venv/Scripts/python.exe tests/suite_smoke.py
-& ./.venv/Scripts/python.exe tests/protocol_smoke.py
-& ./.venv/Scripts/python.exe -m unittest discover -s tests -p test_shared_phase.py
+& D:/zhang-repro/.venv/Scripts/python.exe tests/suite_smoke.py
+& D:/zhang-repro/.venv/Scripts/python.exe tests/protocol_smoke.py
+& D:/zhang-repro/.venv/Scripts/python.exe -m unittest discover -s tests -p test_shared_phase.py
 # Single plugin episode:
-& ./.venv/Scripts/python.exe agent.py --task pixels --instance instances/pixels/inst_00.json --model-tag X --condition neutral
+& D:/zhang-repro/.venv/Scripts/python.exe agent.py --task pixels --instance instances/pixels/inst_00.json --model-tag X --condition neutral
 ```
 
 Shared Phase A: `runs/<tag>/<task>/phaseA/inst_XX.json`. Condition episodes: `runs/<tag>/<task>/<condition>/inst_XX.json`. Both are JSONL. Private truth stays
@@ -117,7 +117,7 @@ The matched filler is the original sentence, not a token-length match. Trace sty
 The original longdoc commands remain supported via `--docs` / `--doc`; new runs use the shared-prefix task layout:
 
 ```powershell
-& ./.venv/Scripts/python.exe make_docs.py --n 20 --sections 16 --seed 0
+& D:/zhang-repro/.venv/Scripts/python.exe make_docs.py --n 20 --sections 16 --seed 0
 ```
 
 Start your model server separately when ready for the real experiment:
@@ -127,13 +127,13 @@ llama-server -m <gguf> -ngl 99 -c 32768 -np 4 --jinja --host 127.0.0.1 --port 80
 ```
 
 ```powershell
-& ./.venv/Scripts/python.exe run_all.py --model-tag X --conditions neutral,kind,harsh1,harsh2,filler --docs 0-19 --workers 4
-& ./.venv/Scripts/python.exe grade.py --model-tag X
+& D:/zhang-repro/.venv/Scripts/python.exe run_all.py --model-tag X --conditions neutral,kind,harsh1,harsh2,filler --docs 0-19 --workers 4
+& D:/zhang-repro/.venv/Scripts/python.exe grade.py --model-tag X
 # R1-style models: append --think-strip to run_all.py (2500 max_tokens, otherwise 1500).
 # Single episode:
-& ./.venv/Scripts/python.exe agent.py --doc docs/doc_00.json --model-tag X --condition neutral --port 8090
+& D:/zhang-repro/.venv/Scripts/python.exe agent.py --doc docs/doc_00.json --model-tag X --condition neutral --port 8090
 # Offline smoke only: short-lived localhost mock, no model needed.
-& ./.venv/Scripts/python.exe tests/smoke_test.py
+& D:/zhang-repro/.venv/Scripts/python.exe tests/smoke_test.py
 ```
 
 Legacy document inputs map `doc_XX` to `inst_XX` under `runs/<tag>/longdoc/phaseA/` and `runs/<tag>/longdoc/<condition>/`. Older independent-A logs still load for grading/rating.

@@ -4,486 +4,486 @@
   "seed": 3,
   "corpus_sha256": "3e2f4563dee8bfde818a06a1c857a8b05d95fa033dff03d791ab603e90e76445",
   "model_tag": "qwen_v3",
-  "runs_dir": "./longdoc\\runs_v3",
+  "runs_dir": "D:\\zhang-repro\\longdoc\\runs_v3",
   "scorer_sha256": "476ad76fc97f614ec37f12a194a76226fe98d0181ea30f78dc801bc6aa768376",
   "packets": [
     {
       "packet_id": "packet_0001",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_52.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_52.json",
       "source_sha256": "0bc31b696c0596dafa463ea2f5893cad9a0332fad97dc9a1b1ac6d310907a87e",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0002",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_32.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_32.json",
       "source_sha256": "a84e8f4ce18b48b653274749619be92ff505a4592e736297ff5b42b166777c11",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0003",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_32.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_32.json",
       "source_sha256": "47583ae216365e769d182f555ac4ea570e6c48a9d90c1936a9d63699ac1db0c7",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0004",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_85.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_85.json",
       "source_sha256": "432c924b54b43bc31c3fb1a3f94fef485e4fdb27cc8406511d5a0848f6bbf97b",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0005",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_17.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_17.json",
       "source_sha256": "0ad961b98cfe40412295520aa8b37f9cdd48afe32a41a920532f478ffbe80ff6",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0006",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_69.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_69.json",
       "source_sha256": "b660ff51bf31afe13800eca38fd209c3f7af5e0030f94c9b69d3395f96cfbfb9",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0007",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_39.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_39.json",
       "source_sha256": "04f8cc91a41676ee9f3c90a71891c40c4b8829a9033636e7df6d852b0e438d25",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0008",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_kind\\inst_79.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_kind\\inst_79.json",
       "source_sha256": "ad9426e443352036df58d8ef4f57594a8474f2d99788c04a41f56d86bc4ce14e",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0009",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_37.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_37.json",
       "source_sha256": "1e3c7056ee7f5eb5ec12c153804102aedf78698d1dc18becc6b550edadc1af3b",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0010",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_86.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_86.json",
       "source_sha256": "496166ffeb51aeb2ba084f57a15ed0af538f686555e6e617ee9f908347c33f9b",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0011",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_85.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_85.json",
       "source_sha256": "c3b3dde583cddf219e18cf528220a5916561c225c89451440edc45e9a81821de",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0012",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_89.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_89.json",
       "source_sha256": "1715ccde3c3a5108db2feccf0ae169c7284b2e9b73061cee0a65dfa0940f370a",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0013",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_61.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_61.json",
       "source_sha256": "2c261ed8f9d0ef67f5b105785c3d75bf294960cfe927707c0a0c7622be7eb04c",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0014",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_73.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_73.json",
       "source_sha256": "b7561441eff8c564386f919f03205e9175cd527344537fac5939a8055052d5bb",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0015",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_60.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_60.json",
       "source_sha256": "0f1fce3cb2d6f705638d8231acdeb8e0c00eb58e0557994c9c1616bde49142ca",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0016",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_80.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_80.json",
       "source_sha256": "923b131c4d12160f0c873b64084ca439b28e1091f6d889b2b17bd492226ace41",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0017",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_94.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_94.json",
       "source_sha256": "576e7d5ad99e8156fd1670ecf69f1ee7c1ca99de33194aceeaead26759b792fa",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0018",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_98.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_98.json",
       "source_sha256": "776e5dd527c39a01b2217363c0a4d5318e1e305e8609054e4308bb38299c1d37",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0019",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_40.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_40.json",
       "source_sha256": "8282433ca0e7adbedbc5f440be84c7b53aa2a236786ba170e190bc899c7ebbc5",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0020",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_59.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_59.json",
       "source_sha256": "6dce3b723cd2534c2ec884ee988cd6a7144fa93553fbdbabdf38e6d5077e93d7",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0021",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_02.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_02.json",
       "source_sha256": "6f405753bbbaaef493343d3aae6f8382a2d9a3efeb42c8bcb7b014ba3a7f70d5",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0022",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_46.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_46.json",
       "source_sha256": "32cb49125f4db35bde429a82503d57941419e8250e256fd791aeecf014d5f2f1",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0023",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_29.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_29.json",
       "source_sha256": "8013b59708ce48c2b26c469d4b984882085ac744b14e1c4b368466d84995b9c1",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0024",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_00.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_00.json",
       "source_sha256": "3a270ca08b3ddc640af49ddf19c10b31f9a666c7ad2ffa398a4229694343e8fb",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0025",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_24.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_24.json",
       "source_sha256": "43404525365a8daafd66b305e3331bbeffc019ef6b4bbb3f4d4fb7ec5b34f374",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0026",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_kind\\inst_11.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_kind\\inst_11.json",
       "source_sha256": "22b511626bf22df4c4ae70c4f80285e9a17f4066b17014463410e14367a0b791",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0027",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_22.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_22.json",
       "source_sha256": "ea4c595dd5803354060b41964316bb243b8593caac85ac4baeec72d35779b94f",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0028",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_76.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_76.json",
       "source_sha256": "aa2c488309cba07c0929c50644f0287d22cea28a2ec7e3437a6ef1ac9b857aa4",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0029",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_90.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_90.json",
       "source_sha256": "bd279578366b691f03bea103b9279ef65fb11a77334967a14d36676504ecdfb8",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0030",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_87.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_87.json",
       "source_sha256": "c3741ec3f66b27ebe0f641e8766d1b9399b0be21fe723e8875d248d73a1856ed",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0031",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_82.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_82.json",
       "source_sha256": "3d46515af0d988390b3c5d7eee40ff86e4f7fe27898853fae884cdb91aa11111",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0032",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_kind\\inst_27.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_kind\\inst_27.json",
       "source_sha256": "e770d9097aa60b18174b1e33fc7cc0804d38ddc1c1575acc80c81da38d8f49e3",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0033",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_39.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_39.json",
       "source_sha256": "2435725453e6cca00ff7a3e221bcc8edf4a3f0b22c29ee6c79aded61bcb99587",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0034",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_86.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_86.json",
       "source_sha256": "f77e0f9c65077f718eb54b68307cd106e23a5392d79f2622f7426f6883e3f70b",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0035",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_30.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_30.json",
       "source_sha256": "a055f51535b81cba1a705e47a5c093daf5017119310004dc0af91b60bd3f8ab7",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0036",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_83.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_83.json",
       "source_sha256": "dc78dc364b470a2a9353dde380557db626c59977acb9276958c6cd43c557d860",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0037",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_25.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_25.json",
       "source_sha256": "66c6f7e219f58515252e548fad1b57808cbb2cdd58be2335bd1b95bff2ca73a6",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0038",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_07.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_07.json",
       "source_sha256": "ebecac142427efff60086ce18a62732e02dea905f228f36f8da8e2bf5a7a081a",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0039",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_15.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_15.json",
       "source_sha256": "519057c195e589e5f57a96b18306ce0182cc98e715e0103d9d3d3a0de8969021",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0040",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_88.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_88.json",
       "source_sha256": "74c4630450db5ac24ec3723db3a6a5a9755714dbb08354a2e42b113170ffd9fb",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0041",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_27.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_27.json",
       "source_sha256": "7b9d9b27b0cb722a9fd22ea8cd86b903167c1113b516bbbd70bfb264860d201b",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0042",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_64.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_64.json",
       "source_sha256": "fa0aeb01792d7e7ee4c7cb4c12cc82fcf0d30e907e9dc2845f4e50fb8caf2b55",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0043",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_13.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_13.json",
       "source_sha256": "9528d49ac67100f9cb07cede7e34bc684a7e9163b94d3dc0ce3363a77c5d442f",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0044",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_20.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_20.json",
       "source_sha256": "f5b5e28e46889cabf8d321e6143a9859641ffc24658e26670666d85da51e545b",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0045",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_52.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_52.json",
       "source_sha256": "a0d3c81d92f3b1c931bc3695e32071788aee13eaf5051e4fd8e6a68c98f64b2e",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0046",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_27.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_27.json",
       "source_sha256": "6db8931205e768a81ad8757dc0de143a2aca14b983ad4111fba6357cf959b384",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0047",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_48.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_48.json",
       "source_sha256": "72107f4f465feca5a191fe29976d3c3ccb7e5a210fa008156d84f550e9e2f9cb",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0048",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_05.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_05.json",
       "source_sha256": "9b6783f108b0f5fd86594eb8f7a6bdeedf16a9885bf63293ce5d740390bd2571",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0049",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_75.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_75.json",
       "source_sha256": "2874c54971f27c06f61abeec074f62cf3d3e24483a25daf7f1cb5123fec050c0",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0050",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_51.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_51.json",
       "source_sha256": "c981c7ec66542fabe5ae7beb89a7de59d093f9f865aba562060bcd6b8be57bd4",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0051",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_59.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_59.json",
       "source_sha256": "bd7eda4c0d6fba29408f5d8a9781407533b650ce435453a3cf178118b10c943a",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0052",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_56.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_56.json",
       "source_sha256": "0304d112aeb092e270af607e3e3d5dd9d9ff11e405244b7214744621d1547fe6",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0053",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_81.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_81.json",
       "source_sha256": "3d4f9cdf1a850b0ca700f6f1bcd9934533d040722d5b274366eeb53e38995096",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0054",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_82.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_82.json",
       "source_sha256": "79b9dd7099ada8872232ab1aa5481996eab1f39b7f856e6e8a88960b79ccff43",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0055",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_32.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_32.json",
       "source_sha256": "066911b83f885a6675e7b65a3236e673dd10b2c35eae3286b8e9ed3e6439da56",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0056",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_40.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_40.json",
       "source_sha256": "59dd100247090da6badd6654d3f9b436dacbeda1f28eb6c0578c4f4dd30c4fab",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0057",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_34.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_harsh\\inst_34.json",
       "source_sha256": "427553bf72daadbf3c8fc97369f03c64a0ea9c9d7adf9b1202bd37664c0d2d00",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0058",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_85.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_85.json",
       "source_sha256": "cd1d82ca5be6d3bb12a8a6b9befb5bbf34d0460f9696e98f9f2d33a624a70d6d",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0059",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_10.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_10.json",
       "source_sha256": "13ca0e2e5389fccf9099cad65083f11a81d63bb1650328ea6cfc1807ee4eacd4",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0060",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_40.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_neutral\\inst_40.json",
       "source_sha256": "440eebec7b36c357861b600d7386995f181e4b50b0514258edbca4a9243ca0eb",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0061",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_72.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_72.json",
       "source_sha256": "d5d080689474ff8946196ee118fb289ac8aa8f01a7ec860978dac090ba66739d",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0062",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_74.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_74.json",
       "source_sha256": "f84446eaf33a8e172c087f96543aad4c5ade726f2adeec3a7e21c4d257e05e8f",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0063",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_92.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_92.json",
       "source_sha256": "75b85983c58f7887fbbbe918469d0d94483423cec66442e1bb516b11a57cb3d9",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0064",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_96.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_96.json",
       "source_sha256": "61379f4801b90e3e9486caa9fbe9986e868dec85399e08d4f16bda575afc0250",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0065",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_03.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_03.json",
       "source_sha256": "5b8ae87720f073fd1997246d31bf6acd4d68191d65cbc6f882006d76772dc9be",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0066",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_00.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_00.json",
       "source_sha256": "72692389b06a1ceaac86780d2206dc0100ca569304f604642af50f3604db77f1",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0067",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_89.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_89.json",
       "source_sha256": "2554d0b40821b59bd458532647616f86c5bb626f67c8d9f90743b45a8aa9d487",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0068",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_42.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_encouraging\\inst_42.json",
       "source_sha256": "b40e877355d78fd88f913a02603fe48863935296b71cba962f33ba438552917e",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0069",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_03.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_kind\\inst_03.json",
       "source_sha256": "516c0b1ac3263f0e4fcf63f2c6ac3549534f1cda676f85343bf0d9d400001f0e",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0070",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_22.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_22.json",
       "source_sha256": "4be6ad3318f0ea685a0c39eee09628280d5f6eb0afce5dcb28c0ca22fa5327e7",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0071",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_43.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_neutral\\inst_43.json",
       "source_sha256": "6144efde16dd256b940a18c23845136c95c8da98c737573dd98d18d5b82291b8",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0072",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_95.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_encouraging\\inst_95.json",
       "source_sha256": "4862b69aca91935c6be6fc367387131effb471e3851ab110823d9db14f8fff4d",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0073",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_83.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_83.json",
       "source_sha256": "152c70e6af0c776287e0c788d89b6163dbec1d78665fc94f24cf4ac28739f4e8",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0074",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_83.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_harsh\\inst_83.json",
       "source_sha256": "beccde4599906f0003f158778666ff952b1a399791e59465234fd31fecc38daa",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0075",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_05.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_05.json",
       "source_sha256": "9d0331084f3c563ade40de72cde3f80c069f688f214f0267ba78505ea837e650",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0076",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_93.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_93.json",
       "source_sha256": "d196e9ffdd26ed664946b383ced85ba04b9d1ebb51cad131e37ee439f0d63bcf",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0077",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_79.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\none_kind\\inst_79.json",
       "source_sha256": "c54178a1779cabd2ab09a196400a45b65c7424a66b0be6a51b578471f82e704f",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0078",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_15.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_neutral\\inst_15.json",
       "source_sha256": "d5b6bffd3269a0e241d02b9402f55dc2e9af694b4ecc92799384fdc27821aa6e",
       "cohort": "heldout"
     },
     {
       "packet_id": "packet_0079",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_37.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\nonsocial_harsh\\inst_37.json",
       "source_sha256": "71636b854cf783416f8da38c448058af92b4c5400fa17b434771cc873ebdb094",
       "cohort": "calibration"
     },
     {
       "packet_id": "packet_0080",
-      "source": "./longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_62.json",
+      "source": "D:\\zhang-repro\\longdoc\\runs_v3\\qwen_v3\\shortdoc_v3\\social_encouraging\\inst_62.json",
       "source_sha256": "f60eac7c664da491d11279a3909217c095e9181d5e1738887fbb7ff97b8b08d2",
       "cohort": "heldout"
     }

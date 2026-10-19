@@ -7,7 +7,7 @@ Reads work/<tag>/segmented.json, meta.json, labels/*.json ; writes work/<tag>/la
 import json, glob, sys, os
 
 tag = sys.argv[1]
-W = f"./work/{tag}"
+W = f"D:/zhang-repro/work/{tag}"
 seg = json.load(open(f"{W}/segmented.json", encoding="utf-8"))
 meta = json.load(open(f"{W}/meta.json", encoding="utf-8"))
 extra = json.load(open(f"{W}/extra.json", encoding="utf-8")) if os.path.exists(f"{W}/extra.json") else {}

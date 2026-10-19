@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager
 
 ROOT=Path(__file__).resolve().parent
-OUT=ROOT.parent/'1_READ_NOW'/'figures'
+OUT=ROOT/'figures'
 OUT.mkdir(exist_ok=True)
 font=Path('/System/Library/Fonts/Supplemental/Times New Roman.ttf')
 if font.exists():font_manager.fontManager.addfont(str(font))

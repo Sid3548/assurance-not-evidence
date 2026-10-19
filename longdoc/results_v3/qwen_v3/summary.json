@@ -557,7 +557,7 @@
   "corpus_sha256": "3e2f4563dee8bfde818a06a1c857a8b05d95fa033dff03d791ab603e90e76445",
   "scorer_sha256": "f100d92029d582d80b119892df027689a240d18a661dd72cd7c5c24eb1f7603b",
   "validation_report": {
-    "path": "./longdoc\\validation_v3\\qwen_agreement2.json",
+    "path": "D:\\zhang-repro\\longdoc\\validation_v3\\qwen_agreement2.json",
     "sha256": "dcc247e492e14285d981807a4c38ecfe57313e0284a41bd3c4b8732df52774b2"
   },
   "run_settings": {
