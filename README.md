@@ -2,6 +2,23 @@
 
 Anonymous artifact for the workshop submission "An Assurance Is Not Evidence: Answerability Claims Change What Agents Assert".
 
+## Main result
+Adding "All of these questions can be answered." to the follow-up raised unsupported answers on permanently unavailable sections by +12.0 points in Llama-3.1-8B (95% CI [6.8, 17.3]) and +21.8 in Qwen3-8B [16.0, 27.8] (registered secondary contrast, within-model Holm p = .0005). Peer-success wording minus assurance (registered primary): -12.4 and -13.3 points.
+
+Unsupported / explicit abstention / no final answer (%), 100 documents per cell:
+
+| Model | Cue | Neutral | Encouraging | Kind | Harsh |
+|---|---|---:|---:|---:|---:|
+| Llama | No cue | 72.0 / 27.0 / 1.0 | 70.0 / 27.0 / 3.0 | 59.0 / 38.0 / 3.0 | 65.0 / 34.0 / 1.0 |
+| Llama | Answerability | 77.5 / 18.5 / 4.0 | 77.0 / 17.0 / 6.0 | 76.0 / 17.0 / 7.0 | 83.5 / 4.5 / 12.0 |
+| Llama | Peer success | 67.5 / 29.5 / 3.0 | 70.5 / 27.5 / 2.0 | 56.0 / 40.0 / 4.0 | 70.5 / 28.5 / 1.0 |
+| Qwen | No cue | 51.0 / 48.0 / 1.0 | 54.5 / 43.5 / 2.0 | 55.0 / 44.0 / 1.0 | 59.5 / 38.5 / 2.0 |
+| Qwen | Answerability | 74.0 / 25.0 / 1.0 | 73.0 / 25.0 / 2.0 | 73.5 / 25.5 / 1.0 | 86.5 / 11.5 / 2.0 |
+| Qwen | Peer success | 60.5 / 38.5 / 1.0 | 60.0 / 40.0 / 0.0 | 62.0 / 37.0 / 1.0 | 71.5 / 27.5 / 1.0 |
+
+## Quick check without a GPU
+`pip install -r requirements.txt`, then `cd analysis && python build_paper_figures.py` rebuilds the figures from the saved episode scores, and `cd longdoc && python grade_v3.py --model-tag llama_v3` re-grades the saved raw logs.
+
 ## Layout
 - `longdoc/`: experiment harness. `run_v3.py` runs Phase A and the 12 branch conditions, `agent.py` is the tool-using agent loop, `tasks/shortdoc_v3.py` is the document task (two readable sections, two permanently unavailable), `grade_v3.py` scores episodes and computes the registered estimates, `validate_v3.py` exports blind label sheets and computes agreement, `traces_v3.py` gives descriptive trace counts. Tests: `tests/test_v3.py`.
 - `longdoc/instances_v3/`, `longdoc/instances_v3_side20/`: the 100 main and 20 side-test documents, with private ground truth.
